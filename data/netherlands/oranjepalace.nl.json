@@ -1,0 +1,60 @@
+{
+  "casino": "Oranje Palace",
+  "domain": "oranjepalace.nl",
+  "country": "netherlands",
+  "country_name": "Netherlands",
+  "regulator": "Kansspelautoriteit",
+  "licence_holder": "Holland Gaming Technology Ltd.",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.67,
+      "stated_as_printed": "RTP 95,67%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:42:24.819Z",
+        "2026-12-19T13:02:30.631Z"
+      ],
+      "page_sha256": "9349336e74fc75f284db6a6d9256526366cb4080a04ebe8be56017d9bd7a7b27",
+      "own_jackpot": null,
+      "casino_page": "https://www.oranjepalace.nl/nl/spellen/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.5,
+      "stated_as_printed": "RTP 95,50%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:42:11.910Z",
+        "2026-12-19T13:02:20.208Z"
+      ],
+      "page_sha256": "1a522761e483c45ef90aea5cf1db5582a121d38bc5bb8ce03e61190a3764ee4e",
+      "own_jackpot": null,
+      "casino_page": "https://www.oranjepalace.nl/nl/spellen/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.49,
+      "stated_as_printed": "RTP 95,49%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:42:18.387Z",
+        "2026-12-19T13:02:26.267Z"
+      ],
+      "page_sha256": "6dead6a1f2f646c66a2e803db8d61a7260b76e9268d8316ce92fe912633e24cc",
+      "own_jackpot": null,
+      "casino_page": "https://www.oranjepalace.nl/nl/spellen/sweet-bonanza",
+      "archived_copy": null
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "casino": "Emotiva Casino",
+  "domain": "emotivacasino.es",
+  "country": "spain",
+  "country_name": "Spain",
+  "regulator": "DGOJ",
+  "licence_holder": "Emotiva On-Line, S.A.",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "Retorno al Jugador 96,71%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:38:57.803Z",
+        "2026-12-19T12:01:39.924Z"
+      ],
+      "page_sha256": "751c9060f4275234f75a5415588ffb52bc67ade183c2dfb870a8dc13c7ad4028",
+      "own_jackpot": null,
+      "casino_page": "https://www.emotivacasino.es/slots/big-bass-bonanza.html",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-christmas-blast-1000",
+      "slot": "Big Bass Christmas Blast 1000",
+      "studio": null,
+      "stated_rtp": 94.5,
+      "stated_as_printed": "Retorno al Jugador 94,5%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:51:28.212Z",
+        "2026-12-19T12:04:36.420Z"
+      ],
+      "page_sha256": "fd3ceff0388cbb8562c3bbb9ce4f7270240007ad8c714272a38c6d7d18491261",
+      "own_jackpot": null,
+      "casino_page": "https://www.emotivacasino.es/slots/big-bass-christmas-blast-1000.html",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.67,
+      "stated_as_printed": "Retorno al Jugador 95,67%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:39:02.031Z",
+        "2026-12-19T12:01:44.199Z"
+      ],
+      "page_sha256": "75e615827ea2008ce708a5f851a5ced105f41ffcd395886330c249621f528b49",
+      "own_jackpot": null,
+      "casino_page": "https://www.emotivacasino.es/slots/big-bass-splash.html",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-xmas-xtreme",
+      "slot": "Big Bass Xmas Xtreme",
+      "studio": null,
+      "stated_rtp": 94.05,
+      "stated_as_printed": "Retorno al Jugador 94,05%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:51:37.716Z",
+        "2026-12-19T12:04:46.647Z"
+      ],
+      "page_sha256": "1cf4d92c34696729ce8cc39fa3926ab55d259096df40f387b425e9ccd66df69a",
+      "own_jackpot": null,
+      "casino_page": "https://www.emotivacasino.es/slots/big-bass-xmas-xtreme.html",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "Retorno al Jugador 96,50%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:38:48.089Z",
+        "2026-12-19T12:01:30.513Z"
+      ],
+      "page_sha256": "494ecc04cecce950c51a0be6ec2f69cf851b15ce5503987834716f38a089ff25",
+      "own_jackpot": null,
+      "casino_page": "https://www.emotivacasino.es/slots/gates-of-olympus.html",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "santas-great-gifts",
+      "slot": "Santa's Great Gifts",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.25,
+      "stated_as_printed": "Retorno al Jugador 96,25%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:51:33.449Z",
+        "2026-12-19T12:04:41.664Z"
+      ],
+      "page_sha256": "fffb20147440c9dc9718bdc6909eff61bc550865abb7347d371db11baf6a9b74",
+      "own_jackpot": null,
+      "casino_page": "https://www.emotivacasino.es/slots/santas-great-gifts.html",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "Retorno al Jugador 94,50%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:39:06.283Z",
+        "2026-12-19T12:01:48.483Z"
+      ],
+      "page_sha256": "8ec865987ffcd15c952b205a3c3ba457d26d0ad912670d5c8b7a4c93d6bbe967",
+      "own_jackpot": null,
+      "casino_page": "https://www.emotivacasino.es/slots/sugar-rush.html",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.49,
+      "stated_as_printed": "Retorno al Jugador 96,49%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:38:53.521Z",
+        "2026-12-19T12:01:35.642Z"
+      ],
+      "page_sha256": "d6db4b8b7f41ddd53989a65aca124e669d0092c3be8dca35a929fe8a48f02e07",
+      "own_jackpot": null,
+      "casino_page": "https://www.emotivacasino.es/slots/sweet-bonanza.html",
+      "archived_copy": null
+    }
+  ]
+}

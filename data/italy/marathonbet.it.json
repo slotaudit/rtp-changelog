@@ -1,0 +1,92 @@
+{
+  "casino": "Marathonbet",
+  "domain": "marathonbet.it",
+  "country": "italy",
+  "country_name": "Italy",
+  "regulator": "ADM",
+  "licence_holder": "Marathonbet Italy S.r.l.",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.67,
+      "stated_as_printed": "RTP 95.67%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:56:33.689Z",
+        "2026-12-19T12:03:49.041Z"
+      ],
+      "page_sha256": "6bb88020b7780732ad3bb98a1897f4438ba83df8029949c3d502d988871425fa",
+      "own_jackpot": null,
+      "casino_page": "https://www.marathonbet.it/casino/giochi/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.67,
+      "stated_as_printed": "RTP 95.67%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:56:38.374Z",
+        "2026-12-19T12:03:54.253Z"
+      ],
+      "page_sha256": "d22d28093659333383d430dfc23ffa8627635de0ebb4ba709b6d49176aeaf3bd",
+      "own_jackpot": null,
+      "casino_page": "https://www.marathonbet.it/casino/giochi/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 96.21,
+      "stated_as_printed": "RTP 96,21%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:56:47.934Z",
+        "2026-12-19T12:04:03.795Z"
+      ],
+      "page_sha256": "424ec78bc1344f709f7e067d3ba41c36e544a971d1a99249b9a23c157274fb22",
+      "own_jackpot": null,
+      "casino_page": "https://www.marathonbet.it/casino/giochi/book-of-dead",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "razor-shark",
+      "slot": "Razor Shark",
+      "studio": "Push Gaming",
+      "stated_rtp": 94.06,
+      "stated_as_printed": "RTP 94.06%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:57:02.818Z",
+        "2026-12-19T12:04:14.484Z"
+      ],
+      "page_sha256": "5fa71d3f08c3524ce6ad4bf1597527e2bac315a91462c47ea56131cb8155059c",
+      "own_jackpot": null,
+      "casino_page": "https://www.marathonbet.it/casino/giochi/razor-shark",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 94.55,
+      "stated_as_printed": "RTP 94.55%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:56:52.805Z",
+        "2026-12-19T12:04:09.583Z"
+      ],
+      "page_sha256": "6b7a7ab95f2aa115c4fcb60a310209be1fcd687b7c782764968e9734c06d1616",
+      "own_jackpot": null,
+      "casino_page": "https://www.marathonbet.it/casino/giochi/wanted-dead-or-a-wild",
+      "archived_copy": null
+    }
+  ]
+}

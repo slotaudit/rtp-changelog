@@ -1,0 +1,108 @@
+{
+  "casino": "Löwen Player",
+  "domain": "loewen-player.de",
+  "country": "germany",
+  "country_name": "Germany",
+  "regulator": "GGL",
+  "licence_holder": "Löwen Play digital GmbH",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.02,
+      "stated_as_printed": "RTP 94,02%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:40:16.017Z",
+        "2026-12-16T03:52:44.381Z"
+      ],
+      "page_sha256": "cd1b24600dfcd7f70c4eb81a5d2c54850116e11b786742d2de6a295ef760d6de",
+      "own_jackpot": null,
+      "casino_page": "https://www.loewen-player.de/virtuelle-online-automatenspiele/pragmatic-play-big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "RTP 94,60%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:40:21.672Z",
+        "2026-12-16T03:52:50.046Z"
+      ],
+      "page_sha256": "d84008be5d33a5eb068ac87b91f19b63ec8e87b311d96de5eced4603073f5c81",
+      "own_jackpot": null,
+      "casino_page": "https://www.loewen-player.de/virtuelle-online-automatenspiele/pragmatic-play-big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 94.25,
+      "stated_as_printed": "RTP 94,25%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:40:33.018Z",
+        "2026-12-16T03:53:01.398Z"
+      ],
+      "page_sha256": "12ab34990315f1ca9bbd129d4f2bf1a7f55d73b4ff21586d69e52993337e9a4a",
+      "own_jackpot": null,
+      "casino_page": "https://www.loewen-player.de/virtuelle-online-automatenspiele/playngo-book-of-dead",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94,50%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:40:03.077Z",
+        "2026-12-16T03:52:31.446Z"
+      ],
+      "page_sha256": "d40b0a33effa597262aa17e90696f367bdd38f8c2c5a1714b677e41121d86120",
+      "own_jackpot": null,
+      "casino_page": "https://www.loewen-player.de/virtuelle-online-automatenspiele/pragmatic-play-gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94,50%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:40:27.346Z",
+        "2026-12-16T03:52:55.725Z"
+      ],
+      "page_sha256": "389ef0f3a32f28a439a35b4ba37d13e8a568729d227591ae726db1ba77ae639e",
+      "own_jackpot": null,
+      "casino_page": "https://www.loewen-player.de/virtuelle-online-automatenspiele/pragmatic-play-sugar-rush",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.45,
+      "stated_as_printed": "RTP 95,45%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:40:10.334Z",
+        "2026-12-16T03:52:38.683Z"
+      ],
+      "page_sha256": "dacf345e49530d1a1bd67560a46629e7bd6bf0691df7ac115822a67f20120e1c",
+      "own_jackpot": null,
+      "casino_page": "https://www.loewen-player.de/virtuelle-online-automatenspiele/pragmatic-play-sweet-bonanza",
+      "archived_copy": null
+    }
+  ]
+}

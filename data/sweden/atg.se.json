@@ -1,0 +1,188 @@
+{
+  "casino": "ATG",
+  "domain": "atg.se",
+  "country": "sweden",
+  "country_name": "Sweden",
+  "regulator": "Spelinspektionen",
+  "licence_holder": "AB Trav och Galopp",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.02,
+      "stated_as_printed": "ÅTERBETALNING 94.02%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:48:58.646Z",
+        "2026-12-16T03:50:07.769Z"
+      ],
+      "page_sha256": "584b4e87f73cf001f10989f5bcb16c98a4e31a494e11b2b130bc2a2dae35f240",
+      "own_jackpot": null,
+      "casino_page": "https://www.atg.se/casino/spel/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "ÅTERBETALNING 94.6%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:49:04.912Z",
+        "2026-12-16T03:50:14.117Z"
+      ],
+      "page_sha256": "b8d0191d9fbd76f0b755dce24531a778d0a32a4d8c7e8e4ceed931e4c33b2c68",
+      "own_jackpot": null,
+      "casino_page": "https://www.atg.se/casino/spel/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 94.25,
+      "stated_as_printed": "ÅTERBETALNING 94.25%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:49:17.932Z",
+        "2026-12-16T03:50:26.812Z"
+      ],
+      "page_sha256": "bc3f81022d4dccaa8b62f2f96aff42e751a9a6bf3031e1ef22225796e7b0abff",
+      "own_jackpot": null,
+      "casino_page": "https://www.atg.se/casino/spel/book-of-dead",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "ÅTERBETALNING 94.5%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:48:44.943Z",
+        "2026-12-16T03:49:54.282Z"
+      ],
+      "page_sha256": "f7ee5ed2266ef8647b85f49f382c1d0f9ed40aae43969dc52b3593b3db6440ff",
+      "own_jackpot": null,
+      "casino_page": "https://www.atg.se/casino/spel/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "lucky-jingle",
+      "slot": "Lucky Jingle",
+      "studio": null,
+      "stated_rtp": 93.23,
+      "stated_as_printed": "ÅTERBETALNING 93.23%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:19:14.519Z",
+        "2026-12-16T04:20:27.436Z"
+      ],
+      "page_sha256": "5ec3873e0a87b24a75d41c4cc0f6c0150d2a88e8857b2595e0d84a6e8f344a45",
+      "own_jackpot": null,
+      "casino_page": "https://www.atg.se/casino/spel/lucky-jingle",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "pirots-5",
+      "slot": "Pirots 5",
+      "studio": "ELK Studios",
+      "stated_rtp": 94,
+      "stated_as_printed": "ÅTERBETALNING 94%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:19:08.204Z",
+        "2026-12-16T04:20:21.186Z"
+      ],
+      "page_sha256": "0cf74e3f7c226ee6d54a5b399a9054cc6cffc54668d1130cc722baac4f743ae2",
+      "own_jackpot": null,
+      "casino_page": "https://www.atg.se/casino/spel/pirots-5",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "san-quentin-xways",
+      "slot": "San Quentin xWays®",
+      "studio": "Nolimit City",
+      "stated_rtp": 96.03,
+      "stated_as_printed": "ÅTERBETALNING 96.03%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:49:30.768Z",
+        "2026-12-16T03:50:39.437Z"
+      ],
+      "page_sha256": "43f628f8315f37e6dd3eaddbc804f65cc968cfef39d380b09d5125cc390f6383",
+      "own_jackpot": null,
+      "casino_page": "https://www.atg.se/casino/spel/san-quentin",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "starburst",
+      "slot": "Starburst",
+      "studio": "NetEnt",
+      "stated_rtp": 94.05,
+      "stated_as_printed": "ÅTERBETALNING 94.05%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:19:00.883Z",
+        "2026-12-16T04:20:13.547Z"
+      ],
+      "page_sha256": "0c4f2c29f033a9742273abf5275a77938647878af22bca0bd76aab88b832ad2c",
+      "own_jackpot": null,
+      "casino_page": "https://www.atg.se/casino/spel/starburst",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "ÅTERBETALNING 94.5%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:49:11.575Z",
+        "2026-12-16T03:50:20.473Z"
+      ],
+      "page_sha256": "181e606428e6d5d16d9419a39fbaecd068c271143414a656d14352285a08bab9",
+      "own_jackpot": null,
+      "casino_page": "https://www.atg.se/casino/spel/sugar-rush",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.45,
+      "stated_as_printed": "ÅTERBETALNING 95.45%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:48:52.180Z",
+        "2026-12-16T03:50:01.383Z"
+      ],
+      "page_sha256": "0ce434593e7024a7ddb8fc3ad694ad6c4e411364dae651e2ac3f52f1241e208f",
+      "own_jackpot": null,
+      "casino_page": "https://www.atg.se/casino/spel/sweet-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 94.49,
+      "stated_as_printed": "ÅTERBETALNING 94.49%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:49:24.517Z",
+        "2026-12-16T03:50:33.177Z"
+      ],
+      "page_sha256": "76b2ac055968e1ad0297bd6fc5554b5089fdc0488c9a7c33ab0662f5ebcdf377",
+      "own_jackpot": null,
+      "casino_page": "https://www.atg.se/casino/spel/wanted-dead-or-a-wild",
+      "archived_copy": null
+    }
+  ]
+}

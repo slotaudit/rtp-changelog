@@ -1,0 +1,60 @@
+{
+  "casino": "Merkur Bets",
+  "domain": "merkurbets.de",
+  "country": "germany",
+  "country_name": "Germany",
+  "regulator": "GGL",
+  "licence_holder": "Merkur Bets Malta Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 87.01,
+      "stated_as_printed": "RTP 87,01 %*",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:29:29.065Z",
+        "2026-12-16T04:52:04.642Z"
+      ],
+      "page_sha256": "a033065b2fd442388341aa94d76412ccdd195326b170464ae1ed9794052fb9bc",
+      "own_jackpot": null,
+      "casino_page": "https://www.merkurbets.de/slots/big-bass-bonanza-37927",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "lucky-pharaoh-wild",
+      "slot": "Lucky Pharaoh Wild",
+      "studio": "Merkur Gaming",
+      "stated_rtp": 86,
+      "stated_as_printed": "RTP 86 %*",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T04:57:27.573Z",
+        "2026-12-16T06:00:41.892Z"
+      ],
+      "page_sha256": "98977113117473f71708260e65d324f13882bc113536a687ca0386db22eec6ac",
+      "own_jackpot": null,
+      "casino_page": "https://www.merkurbets.de/slots/lucky-pharaoh-wild-69491",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "tizona",
+      "slot": "Tizona",
+      "studio": "Merkur Gaming",
+      "stated_rtp": 87.9,
+      "stated_as_printed": "RTP 87,90 %*",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T04:57:42.076Z",
+        "2026-12-16T06:00:56.609Z"
+      ],
+      "page_sha256": "65c85f1be6694bacb49bdbf63071913c4e7c4b84c9c723f9eb9eac4054c42d13",
+      "own_jackpot": null,
+      "casino_page": "https://www.merkurbets.de/slots/tizona-37247",
+      "archived_copy": null
+    }
+  ]
+}

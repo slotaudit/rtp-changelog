@@ -1,0 +1,44 @@
+{
+  "casino": "Apollo Games",
+  "domain": "apollogames.cz",
+  "country": "czechia",
+  "country_name": "Czechia",
+  "regulator": "Ministry of Finance",
+  "licence_holder": "Apollo Line s.r.o.",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "Big Bass Bonanza nabízí RTP ve výši 96,71 %.",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:15:27.636Z",
+        "2026-12-19T12:04:37.231Z"
+      ],
+      "page_sha256": "219950a17b263e676993054d635dce216bfce5a79ceba15e4839b6a4ebbe4fd3",
+      "own_jackpot": null,
+      "casino_page": "https://www.apollogames.cz/automat-big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.5,
+      "stated_as_printed": "RTP (návratnost hráči) dosahuje 95,5 %.",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:15:18.521Z",
+        "2026-12-19T12:04:32.273Z"
+      ],
+      "page_sha256": "9553a691118ea90b92ac78e4acdd5cd11ff25d44698fdb99d956fa8533f3f9ce",
+      "own_jackpot": null,
+      "casino_page": "https://www.apollogames.cz/automat-gates-of-olympus",
+      "archived_copy": null
+    }
+  ]
+}

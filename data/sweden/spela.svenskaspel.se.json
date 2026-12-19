@@ -1,0 +1,204 @@
+{
+  "casino": "Svenska Spel",
+  "domain": "spela.svenskaspel.se",
+  "country": "sweden",
+  "country_name": "Sweden",
+  "regulator": "Spelinspektionen",
+  "licence_holder": "Svenska Spel Sport & Casino AB",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.02,
+      "stated_as_printed": "RTP 94.02%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:10:24.039Z",
+        "2026-12-16T04:11:36.494Z"
+      ],
+      "page_sha256": "8427d464006caa9b1a358a8153588c7857cbbc76feff069daf9b316854bd1b44",
+      "own_jackpot": null,
+      "casino_page": "https://spela.svenskaspel.se/casino/info/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "RTP 94.6%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:10:29.155Z",
+        "2026-12-16T04:11:42.294Z"
+      ],
+      "page_sha256": "ee7b821ea826dedb97135f293ceb7cad9ea985f3c80e294045175ab644c29773",
+      "own_jackpot": null,
+      "casino_page": "https://spela.svenskaspel.se/casino/info/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 94.25,
+      "stated_as_printed": "RTP 94.25%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:10:39.161Z",
+        "2026-12-16T04:11:52.388Z"
+      ],
+      "page_sha256": "3705bf5f4c91354c3aefe22a0fc92e5d2e508894c7d62c700c9792cb47c79691",
+      "own_jackpot": null,
+      "casino_page": "https://spela.svenskaspel.se/casino/info/book-of-dead",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "cosmic-rush--hyper-hitz-dream-drop",
+      "slot": "Cosmic Rush Hyper Hitz Dream Drop",
+      "studio": null,
+      "stated_rtp": 94.08,
+      "stated_as_printed": "RTP 94.08%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:19:48.705Z",
+        "2026-12-16T04:20:59.557Z"
+      ],
+      "page_sha256": "f863bb3eb6dd4bc4569bb5f97a00d2c26867f9973bf303952a55ded4ded4a094",
+      "own_jackpot": null,
+      "casino_page": "https://spela.svenskaspel.se/casino/info/cosmic-rush--hyper-hitz-dream-drop",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "eruption-blaze-cashingo-rumble",
+      "slot": "Eruption Blaze Cashingo Rumble",
+      "studio": null,
+      "stated_rtp": 94,
+      "stated_as_printed": "RTP 94%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:19:43.502Z",
+        "2026-12-16T04:20:54.604Z"
+      ],
+      "page_sha256": "cbb9034ea0d5993e8438f11c2c0149bf65c27ce785ed65cfd659c810b03c42f7",
+      "own_jackpot": null,
+      "casino_page": "https://spela.svenskaspel.se/casino/info/eruption-blaze-cashingo-rumble",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "game-of-thrones-the-houses-of-power",
+      "slot": "Game of Thrones The Houses of Power",
+      "studio": "Blueprint Gaming",
+      "stated_rtp": 94,
+      "stated_as_printed": "RTP 94%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:19:37.791Z",
+        "2026-12-16T04:20:49.364Z"
+      ],
+      "page_sha256": "99ba2ef642c6c561ad940953225f7e8f02f0c9636ae039acf20ef9e71580d063",
+      "own_jackpot": null,
+      "casino_page": "https://spela.svenskaspel.se/casino/info/game-of-thrones-houses-of-power",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94.5%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:10:13.284Z",
+        "2026-12-16T04:11:24.767Z"
+      ],
+      "page_sha256": "a5e2bf0d0df3d4a3877c6e8bdb1ca9c061333a91cfdbd5cf450f4a7cbd6c04d3",
+      "own_jackpot": null,
+      "casino_page": "https://spela.svenskaspel.se/casino/info/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "razor-shark",
+      "slot": "Razor Shark",
+      "studio": "Push Gaming",
+      "stated_rtp": 94.06,
+      "stated_as_printed": "RTP 94.06%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:10:54.445Z",
+        "2026-12-16T04:12:07.317Z"
+      ],
+      "page_sha256": "4d994ca15f4896018e1342f46fa303e62aae77496531938e15764d5ddf0b0961",
+      "own_jackpot": null,
+      "casino_page": "https://spela.svenskaspel.se/casino/info/razor-shark",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "san-quentin-xways",
+      "slot": "San Quentin xWays®",
+      "studio": "Nolimit City",
+      "stated_rtp": 94.11,
+      "stated_as_printed": "RTP 94.11%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:10:49.320Z",
+        "2026-12-16T04:12:02.295Z"
+      ],
+      "page_sha256": "bb5b7fd93fc8e7eca8b229ff8e712da4366821c9dce5bade72c5ea17d41f343c",
+      "own_jackpot": null,
+      "casino_page": "https://spela.svenskaspel.se/casino/info/san-quentin",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94.5%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:10:34.172Z",
+        "2026-12-16T04:11:47.329Z"
+      ],
+      "page_sha256": "63786571fcaf01d85962b4757290471429879ecff63fa67b8fdb24557f9146ab",
+      "own_jackpot": null,
+      "casino_page": "https://spela.svenskaspel.se/casino/info/sugar-rush",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.45,
+      "stated_as_printed": "RTP 95.45%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:10:18.919Z",
+        "2026-12-16T04:11:30.501Z"
+      ],
+      "page_sha256": "41a657fd142fdc1ea8b604130cc40f15b6dae564f30d6adbb11a0fef01a3b4c8",
+      "own_jackpot": null,
+      "casino_page": "https://spela.svenskaspel.se/casino/info/sweet-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 94.55,
+      "stated_as_printed": "RTP 94.55%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:10:44.334Z",
+        "2026-12-16T04:11:57.368Z"
+      ],
+      "page_sha256": "c8cfdd2222740088249058b089f1c92e7aaa93d8c63ca5c14f8295ce3179683b",
+      "own_jackpot": null,
+      "casino_page": "https://spela.svenskaspel.se/casino/info/wanted-dead-or-a-wild",
+      "archived_copy": null
+    }
+  ]
+}

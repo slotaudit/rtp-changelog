@@ -1,0 +1,44 @@
+{
+  "casino": "Winz",
+  "domain": "winz.nl",
+  "country": "netherlands",
+  "country_name": "Netherlands",
+  "regulator": "Kansspelautoriteit",
+  "licence_holder": "Orange Gaming B.V.",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "Het theoretische uitkeringspercentage (RTP) op het Gates of Olympus slot bedraagt 94,50%. Dat betekent dat van iedere €100 inzet er gemiddeld €94,50 terugkeert bij de speler. De volatiliteit is gemiddeld en de spelers maken kans op een maximale uitbetaling van 5.000 keer de inzet.",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:40:24.107Z",
+        "2026-12-19T13:00:34.226Z"
+      ],
+      "page_sha256": "9b9f4073ef6e59b389508b7d4508d79740a3d69ee3577bb509aae199d124fb82",
+      "own_jackpot": null,
+      "casino_page": "https://www.winz.nl/slots/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "Het theoretische uitkeringspercentage (RTP) op Sugar Rush bedraagt 94,50%. Dat betekent dat van iedere €100 inzet er gemiddeld €94,50 terugkeert bij de speler. De volatiliteit is hoog en de spelers maken kans op een maximale uitbetaling van 5.000 keer de inzet.",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:40:30.246Z",
+        "2026-12-19T13:00:40.983Z"
+      ],
+      "page_sha256": "b398908f4a343fb4a557b9dfde6c1ef86604f55559412c81ccc9c5c3317a2f66",
+      "own_jackpot": null,
+      "casino_page": "https://www.winz.nl/slots/sugar-rush",
+      "archived_copy": null
+    }
+  ]
+}

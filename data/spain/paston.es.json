@@ -1,0 +1,76 @@
+{
+  "casino": "Paston",
+  "domain": "paston.es",
+  "country": "spain",
+  "country_name": "Spain",
+  "regulator": "DGOJ",
+  "licence_holder": "EUROAPUESTAS ONLINE, SAU",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RETORNO AL JUGADOR94.50%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:39:19.557Z",
+        "2026-12-19T12:02:01.793Z"
+      ],
+      "page_sha256": "4fa26efa887b48e72e31327d929daa681e8a62f3b9ab97a8bc207582922b7a0f",
+      "own_jackpot": null,
+      "casino_page": "https://www.paston.es/slots/pragmatic/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "RETORNO AL JUGADOR94.60%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:39:24.917Z",
+        "2026-12-19T12:02:07.157Z"
+      ],
+      "page_sha256": "8df470f6d1008620b28b0aee1c015a555fe52968515f4af7d8069362d4e0a7f9",
+      "own_jackpot": null,
+      "casino_page": "https://www.paston.es/slots/pragmatic/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RETORNO AL JUGADOR94.50%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:39:29.551Z",
+        "2026-12-19T12:02:11.656Z"
+      ],
+      "page_sha256": "d0d378150929e3030273acfd152465ffbe604d2ce5178344100799a54d22739d",
+      "own_jackpot": null,
+      "casino_page": "https://www.paston.es/slots/pragmatic/sugar-rush",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 96.38,
+      "stated_as_printed": "RETORNO AL JUGADOR96.38%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:39:34.013Z",
+        "2026-12-19T12:02:16.036Z"
+      ],
+      "page_sha256": "c5551782112414dd03714798035bda5096fd9e016ec77e2c78913060a9bd0dc9",
+      "own_jackpot": null,
+      "casino_page": "https://www.paston.es/slots/microgaming/wanted-dead-or-a-wild",
+      "archived_copy": null
+    }
+  ]
+}

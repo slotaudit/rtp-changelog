@@ -1,0 +1,204 @@
+{
+  "casino": "Prime Spielhalle",
+  "domain": "primespielhalle.de",
+  "country": "germany",
+  "country_name": "Germany",
+  "regulator": "GGL",
+  "licence_holder": "Skill On Net Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 87.01,
+      "stated_as_printed": "RTP 87,01 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:43:23.921Z",
+        "2026-12-16T03:54:59.984Z"
+      ],
+      "page_sha256": "b3bc97c66e9c05a9dd3b81f1438495a2a3173216ed8fe969071fa809b4f25c53",
+      "own_jackpot": null,
+      "casino_page": "https://www.primespielhalle.de/online-slots/big-bass-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 87,
+      "stated_as_printed": "RTP 87 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:43:29.662Z",
+        "2026-12-16T03:55:06.031Z"
+      ],
+      "page_sha256": "5ed470b95ea06c3c33ed1731b79d836a5f2206f5bfabf80dc13f143b75656679",
+      "own_jackpot": null,
+      "casino_page": "https://www.primespielhalle.de/online-slots/big-bass-splash/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 84,
+      "stated_as_printed": "RTP 84 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:43:41.124Z",
+        "2026-12-16T03:55:17.569Z"
+      ],
+      "page_sha256": "7dd6b534248afeb8279b15c1dfc3eb73a574bfc80f51d598bbf4520bd9763568",
+      "own_jackpot": null,
+      "casino_page": "https://www.primespielhalle.de/online-slots/book-of-dead/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "eye-of-horus",
+      "slot": "Eye of Horus",
+      "studio": "Blueprint Gaming",
+      "stated_rtp": 88.26,
+      "stated_as_printed": "RTP 88,26 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T04:56:31.036Z",
+        "2026-12-16T05:59:44.765Z"
+      ],
+      "page_sha256": "d2560a46e96dec10b741609377627d7ea3c2f033a2d399965df5e62a4f083ad3",
+      "own_jackpot": null,
+      "casino_page": "https://www.primespielhalle.de/online-slots/eye-of-horus/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "fishin-frenzy",
+      "slot": "Fishin' Frenzy",
+      "studio": "Blueprint Gaming",
+      "stated_rtp": 88,
+      "stated_as_printed": "RTP 88 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T04:56:42.849Z",
+        "2026-12-16T05:59:56.571Z"
+      ],
+      "page_sha256": "3e1f7705af8b9417d178513a5d59d57738455e239cffe951e237d001a5d22fc9",
+      "own_jackpot": null,
+      "casino_page": "https://www.primespielhalle.de/online-slots/fishin-frenzy/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 89.51,
+      "stated_as_printed": "RTP 89,51 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:43:12.099Z",
+        "2026-12-16T03:54:47.943Z"
+      ],
+      "page_sha256": "8cffbac452d95843d06e1dae26a67674247bf497ef0e4c0a024853250ca87b3c",
+      "own_jackpot": null,
+      "casino_page": "https://www.primespielhalle.de/online-slots/gates-of-olympus/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "legacy-of-dead",
+      "slot": "Legacy of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 84,
+      "stated_as_printed": "RTP 84 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T04:56:37.055Z",
+        "2026-12-16T05:59:50.758Z"
+      ],
+      "page_sha256": "7023c7c6c2c44bc51ad544d43aee6f40c5c757432dfa63dd3ea5b46bd56a5385",
+      "own_jackpot": null,
+      "casino_page": "https://www.primespielhalle.de/online-slots/legacy-of-dead/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "razor-shark",
+      "slot": "Razor Shark",
+      "studio": "Push Gaming",
+      "stated_rtp": 88.42,
+      "stated_as_printed": "RTP 88,42 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:43:58.299Z",
+        "2026-12-16T03:55:34.823Z"
+      ],
+      "page_sha256": "721c3eb252f48ac8b647b0aeccf476355fe16fb90c649d01c76d3825df6c723b",
+      "own_jackpot": null,
+      "casino_page": "https://www.primespielhalle.de/online-slots/razor-shark/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "san-quentin-xways",
+      "slot": "San Quentin xWays®",
+      "studio": "Nolimit City",
+      "stated_rtp": 90.11,
+      "stated_as_printed": "RTP 90,11 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:43:52.573Z",
+        "2026-12-16T03:55:29.078Z"
+      ],
+      "page_sha256": "7bfa6d80943c43ad8f692eefaaa5dc02a84c629b78fa560ecbe162e9019eaf55",
+      "own_jackpot": null,
+      "casino_page": "https://www.primespielhalle.de/online-slots/san-quentin-xways/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 87,
+      "stated_as_printed": "RTP 87 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:43:35.432Z",
+        "2026-12-16T03:55:11.791Z"
+      ],
+      "page_sha256": "5b9a7152e77b18c35b2e9b18dc17dc447f937aba367047424de8f0533c95ce84",
+      "own_jackpot": null,
+      "casino_page": "https://www.primespielhalle.de/online-slots/sugar-rush/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 89.55,
+      "stated_as_printed": "RTP 89,55 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:43:18.133Z",
+        "2026-12-16T03:54:54.051Z"
+      ],
+      "page_sha256": "afcf2195574ffc581086a9ac1486edb1aa5754f4eee14c0614d9cd27009dc6ea",
+      "own_jackpot": null,
+      "casino_page": "https://www.primespielhalle.de/online-slots/sweet-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 88.42,
+      "stated_as_printed": "RTP 88,42 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:43:46.849Z",
+        "2026-12-16T03:55:23.329Z"
+      ],
+      "page_sha256": "74ec1406493ed4d448fc4bd4e804a959294f5bb2bbae60111c990662522c2574",
+      "own_jackpot": null,
+      "casino_page": "https://www.primespielhalle.de/online-slots/wanted-dead-or-a-wild/",
+      "archived_copy": null
+    }
+  ]
+}

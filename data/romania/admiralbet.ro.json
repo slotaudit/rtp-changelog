@@ -1,0 +1,92 @@
+{
+  "casino": "Admiralbet",
+  "domain": "admiralbet.ro",
+  "country": "romania",
+  "country_name": "Romania",
+  "regulator": "ONJN",
+  "licence_holder": "MEGABET INTERNATIONAL SRL",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "RTP: 96.71% (valoare teoretică, poate varia ușor în funcție de operator)",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:31:02.290Z",
+        "2026-12-19T12:01:40.164Z"
+      ],
+      "page_sha256": "a4fbdd89076605dd6e7aff42065e6c1601430bd9cc5f4cbc8acea7f61a3c9961",
+      "own_jackpot": null,
+      "casino_page": "https://www.admiralbet.ro/casino/demo/prag-big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "RTP 96,71%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:31:07.573Z",
+        "2026-12-19T12:01:45.395Z"
+      ],
+      "page_sha256": "6ac3edd187414dee8a28525fdbe29c255ea94111789f327942678325b803f57a",
+      "own_jackpot": null,
+      "casino_page": "https://www.admiralbet.ro/casino/demo/prag-big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "Slotul are un RTP teoretic de 96,5%, valabil atât în demo, cât și în varianta pe bani reali.",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:30:48.102Z",
+        "2026-12-19T12:01:28.339Z"
+      ],
+      "page_sha256": "42e267e44aabb4be2ee7e0dafce833e9e639b26d631868094d294adf66bd0a8d",
+      "own_jackpot": null,
+      "casino_page": "https://www.admiralbet.ro/casino/demo/prag-gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "RTP: Valoarea teoretică de returnare către jucător (Return To Player) este în jur de 96,5%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:31:12.639Z",
+        "2026-12-19T12:01:50.312Z"
+      ],
+      "page_sha256": "2fcb892cbe441ae443062fd93050e36a580559457caf965751c3648a5c138a27",
+      "own_jackpot": null,
+      "casino_page": "https://www.admiralbet.ro/casino/demo/prag-sugar-rush",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.49,
+      "stated_as_printed": "RTP: 96,49% (Randament Teoretic pentru Jucător).",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:30:56.708Z",
+        "2026-12-19T12:01:35.033Z"
+      ],
+      "page_sha256": "963a07cfb1ef2ca30ad625bf4656f91c09a5eae89a9caa69d49cc9dd72bf1945",
+      "own_jackpot": null,
+      "casino_page": "https://www.admiralbet.ro/casino/demo/prag-sweet-bonanza",
+      "archived_copy": null
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "casino": "SlotMagie",
+  "domain": "slotmagie.de",
+  "country": "germany",
+  "country_name": "Germany",
+  "regulator": "GGL",
+  "licence_holder": "Solis Ortus Service Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 87,
+      "stated_as_printed": "RTP beträgt 87 Prozent",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:42:40.050Z",
+        "2026-12-16T03:54:17.163Z"
+      ],
+      "page_sha256": "fc0e77942aaa86abad1cae7efe3a73aceff9863aae7a601c14567c22cbca63db",
+      "own_jackpot": null,
+      "casino_page": "https://www.slotmagie.de/slots/pragmatic-play/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "legacy-of-dead",
+      "slot": "Legacy of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 84.55,
+      "stated_as_printed": "RTP liegt bei 84,55 Prozent",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:17:48.629Z",
+        "2026-12-16T04:50:50.584Z"
+      ],
+      "page_sha256": "69105c092f480b5d82402cb5952f272a5d7d0d624f2c1c99c25c81c1ad61aa7d",
+      "own_jackpot": null,
+      "casino_page": "https://www.slotmagie.de/slots/playngo/legacy-of-dead",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 87,
+      "stated_as_printed": "Ihr RTP liegt bei 87,00 Prozent.",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:42:46.241Z",
+        "2026-12-16T03:54:23.594Z"
+      ],
+      "page_sha256": "a00ca29859a61a0f228a85047d3e61e28ed5071610c7a8dd46691c19c1cd6b54",
+      "own_jackpot": null,
+      "casino_page": "https://www.slotmagie.de/slots/pragmatic-play/sugar-rush",
+      "archived_copy": null
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "casino": "Ice36",
+  "domain": "ice36.co.uk",
+  "country": "united-kingdom",
+  "country_name": "United Kingdom",
+  "regulator": "Gambling Commission",
+  "licence_holder": "Skill On Net Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "RTP 94.6%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:27:02.170Z",
+        "2026-12-16T05:11:31.578Z"
+      ],
+      "page_sha256": "7e94623abf53ae5fecde5eeddadd1a6694529b06b487877811fb7117ae890ed2",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.co.uk/slots-jackpots/big-bass-splash/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 91,
+      "stated_as_printed": "RTP 91%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:27:12.634Z",
+        "2026-12-16T05:11:42.011Z"
+      ],
+      "page_sha256": "9f921bef20a7c56341e1ade767a073cfd4bf655ed02884609f3f44ca8b1829f9",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.co.uk/slots-jackpots/book-of-dead/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94.5%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:26:46.615Z",
+        "2026-12-16T05:11:15.868Z"
+      ],
+      "page_sha256": "87cb011ebc411bf288eae56d8fb2a7a785130762927cd672e4d9c2bd1644379f",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.co.uk/slots-jackpots/gates-of-olympus/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "razor-shark",
+      "slot": "Razor Shark",
+      "studio": "Push Gaming",
+      "stated_rtp": 95,
+      "stated_as_printed": "RTP 95%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:27:27.286Z",
+        "2026-12-16T05:11:56.511Z"
+      ],
+      "page_sha256": "75f3c9e76edb279b1f36c0f137c880d8a8d3fec940864ace80519a1366e6429c",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.co.uk/slots-jackpots/razor-shark/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "san-quentin-xways",
+      "slot": "San Quentin xWays®",
+      "studio": "Nolimit City",
+      "stated_rtp": 94.11,
+      "stated_as_printed": "RTP 94.11%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:27:22.667Z",
+        "2026-12-16T05:11:52.104Z"
+      ],
+      "page_sha256": "7972b1c5f878b27c7fc19211a000c4d37989c26768e797d39b7952bbfa6ed72c",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.co.uk/slots-jackpots/san-quentin-xways/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94.5%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:27:07.336Z",
+        "2026-12-16T05:11:36.784Z"
+      ],
+      "page_sha256": "fa4638e34f3991cd9a6e9e173dbd89d099d0e0b1c63d1a2ca790b5cb420305aa",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.co.uk/slots-jackpots/sugar-rush/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.45,
+      "stated_as_printed": "RTP 95.45%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:26:51.595Z",
+        "2026-12-16T05:11:20.915Z"
+      ],
+      "page_sha256": "813cadc0c01fb6414d3c8f40d34f0282071b3a9b56e78a04911a134a5921c9bd",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.co.uk/slots-jackpots/sweet-bonanza/",
+      "archived_copy": null
+    }
+  ]
+}

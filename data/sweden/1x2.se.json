@@ -1,0 +1,28 @@
+{
+  "casino": "1x2",
+  "domain": "1x2.se",
+  "country": "sweden",
+  "country_name": "Sweden",
+  "regulator": "Spelinspektionen",
+  "licence_holder": "PAF MT Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "razor-shark",
+      "slot": "Razor Shark",
+      "studio": "Push Gaming",
+      "stated_rtp": 96.7,
+      "stated_as_printed": "RTP (Return to Play): 96,70 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:58:52.152Z",
+        "2026-12-16T03:59:55.610Z"
+      ],
+      "page_sha256": "e2fdf1f1155c1a000dd8183183d11558ea1e462702606a46870281eae544dcc7",
+      "own_jackpot": null,
+      "casino_page": "https://www.1x2.se/slots/game/razor-shark",
+      "archived_copy": null
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "casino": "Mega Casino",
+  "domain": "megacasino.dk",
+  "country": "denmark",
+  "country_name": "Denmark",
+  "regulator": "Spillemyndigheden",
+  "licence_holder": "Skill on Net Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.02,
+      "stated_as_printed": "RTP 94,02 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:04:41.269Z",
+        "2026-12-16T04:28:45.579Z"
+      ],
+      "page_sha256": "255fc3d8f7392f16c7d7e4a7859653d856da968c2f8ccef03815634fd74cc018",
+      "own_jackpot": null,
+      "casino_page": "https://www.megacasino.dk/online-slots/big-bass-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "RTP 94,6 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:04:46.585Z",
+        "2026-12-16T04:28:50.537Z"
+      ],
+      "page_sha256": "f09fb051c37eade189420daa6d083a2ce1eb5b1940ee9c180b7ab4587a20d0fb",
+      "own_jackpot": null,
+      "casino_page": "https://www.megacasino.dk/online-slots/big-bass-splash/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 91,
+      "stated_as_printed": "RTP 91 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:04:56.866Z",
+        "2026-12-16T04:29:01.193Z"
+      ],
+      "page_sha256": "19ec013014a824dd0a91307438a4a2237575c1a809e3dffbd2ae46bdedcf425d",
+      "own_jackpot": null,
+      "casino_page": "https://www.megacasino.dk/online-slots/book-of-dead/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94,5 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:04:30.517Z",
+        "2026-12-16T04:28:35.247Z"
+      ],
+      "page_sha256": "fc9690b477519aec66d4aa45f1bf93fb9cc3316f6646f80228964c618eca121a",
+      "own_jackpot": null,
+      "casino_page": "https://www.megacasino.dk/online-slots/gates-of-olympus/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "razor-shark",
+      "slot": "Razor Shark",
+      "studio": "Push Gaming",
+      "stated_rtp": 95,
+      "stated_as_printed": "RTP 95 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:05:02.237Z",
+        "2026-12-16T04:29:06.400Z"
+      ],
+      "page_sha256": "8fcd051ea018c6d7f8d8499a47b87fdada9f2e6e630143e975262efb3f0eaee0",
+      "own_jackpot": null,
+      "casino_page": "https://www.megacasino.dk/online-slots/razor-shark/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94,5 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:04:51.731Z",
+        "2026-12-16T04:28:55.454Z"
+      ],
+      "page_sha256": "03cda3e9711001cf6c1d07f95ef3db9e61f2c17114cc8806b8632564d122e502",
+      "own_jackpot": null,
+      "casino_page": "https://www.megacasino.dk/online-slots/sugar-rush/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.45,
+      "stated_as_printed": "RTP 95,45 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:04:36.034Z",
+        "2026-12-16T04:28:40.561Z"
+      ],
+      "page_sha256": "44889d30bd15c30471aff2b9a7c0db1eb0c28dfd26447cb827aa4b1ccc9bbe38",
+      "own_jackpot": null,
+      "casino_page": "https://www.megacasino.dk/online-slots/sweet-bonanza/",
+      "archived_copy": null
+    }
+  ]
+}

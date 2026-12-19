@@ -1,0 +1,108 @@
+{
+  "casino": "Spin Genie",
+  "domain": "spingenie.com",
+  "country": "united-kingdom",
+  "country_name": "United Kingdom",
+  "regulator": "Gambling Commission",
+  "licence_holder": "Skill On Net Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "The Big Bass Bonanza slot game has a theoretical RTP (return to player) of 96.71%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:26:13.886Z",
+        "2026-12-16T05:10:43.671Z"
+      ],
+      "page_sha256": "44110b226e4d83cfd639a1c519cdb63564ff3bdd6146ebd53578c8c090535b74",
+      "own_jackpot": null,
+      "casino_page": "https://www.spingenie.com/slots/big-bass-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-ra-magic",
+      "slot": "Book of Ra Magic",
+      "studio": null,
+      "stated_rtp": 95.03,
+      "stated_as_printed": "Book of Ra Magic has a Return-to-Player rate (frequently known as RTP) of 95.03%.",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T04:05:11.912Z",
+        "2026-12-16T05:27:22.844Z"
+      ],
+      "page_sha256": "3d2c32056beecb64567333f30e4be5ac91232e3a4c472e1aad317bf0d6bbef89",
+      "own_jackpot": null,
+      "casino_page": "https://www.spingenie.com/slots/book-of-ra-magic/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "Pragmatic Play’s Gates of Olympus game has a default RTP of 96.50% and a very high volatility.",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:26:03.665Z",
+        "2026-12-16T05:10:33.639Z"
+      ],
+      "page_sha256": "4978147fe6f72ac88e1fa9592d850295b6a4448d97c24f2b4b74cc0aa28e9026",
+      "own_jackpot": null,
+      "casino_page": "https://www.spingenie.com/slots/gates-of-olympus/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "razor-shark",
+      "slot": "Razor Shark",
+      "studio": "Push Gaming",
+      "stated_rtp": 96.7,
+      "stated_as_printed": "The Razor Shark slot machine has a theoretical return to player of 96.7%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:26:42.087Z",
+        "2026-12-16T05:11:11.310Z"
+      ],
+      "page_sha256": "0f3a5cc7a28ab91bc96f0dbe048dc48ea9c1e8d17fab76e50dfb2360329580ff",
+      "own_jackpot": null,
+      "casino_page": "https://www.spingenie.com/slots/razor-shark/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.29,
+      "stated_as_printed": "The RTP is 96.29%.",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:26:23.485Z",
+        "2026-12-16T05:10:52.916Z"
+      ],
+      "page_sha256": "1d652d3f0ce6e01b69248a86fa5424fef8627496cf61fa5dbc8609648d98efe5",
+      "own_jackpot": null,
+      "casino_page": "https://www.spingenie.com/slots/sugar-rush/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 92.33,
+      "stated_as_printed": "The Return to Player (RTP) percentage of the game falls below the average at 92.33%.",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:26:32.816Z",
+        "2026-12-16T05:11:02.289Z"
+      ],
+      "page_sha256": "fa3f2eb50c6fed79331e8072f4050bcf41ee4723e6414874495ec58f4aefd08d",
+      "own_jackpot": null,
+      "casino_page": "https://www.spingenie.com/slots/wanted-dead-or-a-wild/",
+      "archived_copy": null
+    }
+  ]
+}

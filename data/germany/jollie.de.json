@@ -1,0 +1,76 @@
+{
+  "casino": "Jollie",
+  "domain": "jollie.de",
+  "country": "germany",
+  "country_name": "Germany",
+  "regulator": "GGL",
+  "licence_holder": "Aurora Alea A/S",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 87.25,
+      "stated_as_printed": "RTP 87,25%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:38:24.908Z",
+        "2026-12-16T03:38:28.026Z"
+      ],
+      "page_sha256": "7689474d9118af92480ff0b5289c52763447d1541fbf33ddcdada6262e517f38",
+      "own_jackpot": null,
+      "casino_page": "https://jollie.de/spiele/book-of-dead",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-holla-bonus-spin",
+      "slot": "Book of Holla: Bonus Spin",
+      "studio": "Hölle Games",
+      "stated_rtp": 84.71,
+      "stated_as_printed": "RTP 84,71%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T04:57:02.448Z",
+        "2026-12-16T06:00:16.303Z"
+      ],
+      "page_sha256": "b7416f960f9811594e728648778f9fe5a5301498fec77b75caa818b197682255",
+      "own_jackpot": null,
+      "casino_page": "https://jollie.de/spiele/book-of-holla-bonus-spin",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "legacy-of-dead",
+      "slot": "Legacy of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 87.56,
+      "stated_as_printed": "RTP 87,56%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T04:56:48.610Z",
+        "2026-12-16T06:00:02.312Z"
+      ],
+      "page_sha256": "04e7edab67e6a6ec94d67eb2ae82b9b120a3c6feae7850f7535ad2255da344c0",
+      "own_jackpot": null,
+      "casino_page": "https://jollie.de/spiele/legacy-of-dead",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "rise-of-olympus",
+      "slot": "Rise of Olympus",
+      "studio": "Play'n GO",
+      "stated_rtp": 87.5,
+      "stated_as_printed": "RTP 87,5%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T04:56:56.207Z",
+        "2026-12-16T06:00:10.067Z"
+      ],
+      "page_sha256": "a8b57fc40c4500af42fd00b3111319e98e8b7526f80f9dcf1d79972b42508214",
+      "own_jackpot": null,
+      "casino_page": "https://jollie.de/spiele/rise-of-olympus",
+      "archived_copy": null
+    }
+  ]
+}

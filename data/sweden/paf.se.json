@@ -1,0 +1,60 @@
+{
+  "casino": "Paf",
+  "domain": "paf.se",
+  "country": "sweden",
+  "country_name": "Sweden",
+  "regulator": "Spelinspektionen",
+  "licence_holder": "Paf International p.l.c.",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 96.2,
+      "stated_as_printed": "RTP: ca 96,20 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:57:50.706Z",
+        "2026-12-16T03:58:53.429Z"
+      ],
+      "page_sha256": "8371fa6d513d2eaf82856ad503ed717cc95ff8f8164ebbf1e0d99a027721f196",
+      "own_jackpot": null,
+      "casino_page": "https://www.paf.se/slots/game/book-of-dead",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "RTP: ca 96,5 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:57:22.701Z",
+        "2026-12-16T03:58:25.639Z"
+      ],
+      "page_sha256": "bbd6c369888e45c3e9d44f96f2676d89cd8eb05ad1a6ea9fe499722cd9134e7d",
+      "own_jackpot": null,
+      "casino_page": "https://www.paf.se/slots/game/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "RTP: ca 96,5 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:57:28.536Z",
+        "2026-12-16T03:58:31.429Z"
+      ],
+      "page_sha256": "a7a5d2424d996c0da017368580d0419f3b1a9274c4bf5b5fe6ac43b4957e464f",
+      "own_jackpot": null,
+      "casino_page": "https://www.paf.se/slots/game/sweet-bonanza",
+      "archived_copy": null
+    }
+  ]
+}

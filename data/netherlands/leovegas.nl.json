@@ -1,0 +1,140 @@
+{
+  "casino": "LeoVegas",
+  "domain": "leovegas.nl",
+  "country": "netherlands",
+  "country_name": "Netherlands",
+  "regulator": "Kansspelautoriteit",
+  "licence_holder": "LeoVegas Gaming p.l.c.",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 92.05,
+      "stated_as_printed": "Min. uitkeringspercentage (RTP) 92.05% · Max. uitkeringspercentage (RTP) 92.05% · LeoJackpot: Ja",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:35:12.601Z",
+        "2026-12-19T13:00:55.841Z"
+      ],
+      "page_sha256": "ca14a25c34e04e006eb413995b284b41f1b0c3fe6620a9a9d49547d87ba63461",
+      "own_jackpot": "LeoJackpot",
+      "casino_page": "https://www.leovegas.nl/game/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "Min. uitkeringspercentage (RTP) 94.60% · Max. uitkeringspercentage (RTP) 94.60% · LeoJackpot: Ja",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:35:18.190Z",
+        "2026-12-19T13:01:00.550Z"
+      ],
+      "page_sha256": "c21eb2ec30978a972af2edcedc38b4f85c947b6521afdcac88d4aa05c2a1061b",
+      "own_jackpot": "LeoJackpot",
+      "casino_page": "https://www.leovegas.nl/game/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "Min. uitkeringspercentage (RTP) 94.50% · Max. uitkeringspercentage (RTP) 94.50% · LeoJackpot: Ja",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:35:01.454Z",
+        "2026-12-19T13:00:46.316Z"
+      ],
+      "page_sha256": "83732bceaebcf1ef393c871584fd997fc2ff6f52c8f218cacb6145be2819455c",
+      "own_jackpot": "LeoJackpot",
+      "casino_page": "https://www.leovegas.nl/game/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "razor-shark",
+      "slot": "Razor Shark",
+      "studio": "Push Gaming",
+      "stated_rtp": 94.06,
+      "stated_as_printed": "Min. uitkeringspercentage (RTP) 94.06% · Max. uitkeringspercentage (RTP) 94.06% · LeoJackpot: Ja",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:35:34.872Z",
+        "2026-12-19T13:01:09.883Z"
+      ],
+      "page_sha256": "d348818624db682aa77b6ca3f161ad68d3569ad7fb8882d40f40bca1aa237f02",
+      "own_jackpot": "LeoJackpot",
+      "casino_page": "https://www.leovegas.nl/game/razor-shark",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "san-quentin-xways",
+      "slot": "San Quentin xWays®",
+      "studio": "Nolimit City",
+      "stated_rtp": 94.11,
+      "stated_as_printed": "Min. uitkeringspercentage (RTP) 94.11% · Max. uitkeringspercentage (RTP) 94.11% · LeoJackpot: Ja",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:35:40.395Z",
+        "2026-12-19T13:01:14.553Z"
+      ],
+      "page_sha256": "c22b960e0f1ba895b0a57e480a04ad85e677db132c1babd0fdc0000438e8db18",
+      "own_jackpot": "LeoJackpot",
+      "casino_page": "https://www.leovegas.nl/game/san-quentin-xways",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 87,
+      "stated_as_printed": "Min. uitkeringspercentage (RTP) 87.00% · Max. uitkeringspercentage (RTP) 87.00% · LeoJackpot: Ja",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:35:23.725Z",
+        "2026-12-19T13:01:05.190Z"
+      ],
+      "page_sha256": "80448285562ecf7567e860de19db0cbbac4d9577b80194f58131fe52670a72a4",
+      "own_jackpot": "LeoJackpot",
+      "casino_page": "https://www.leovegas.nl/game/sugar-rush",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 92.04,
+      "stated_as_printed": "Min. uitkeringspercentage (RTP) 92.04% · Max. uitkeringspercentage (RTP) 92.04% · LeoJackpot: Ja",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:35:07.026Z",
+        "2026-12-19T13:00:51.313Z"
+      ],
+      "page_sha256": "f51ca682d1c556a39e6e3764ecf3deea554484e771bbdbad96175cffd5004a79",
+      "own_jackpot": "LeoJackpot",
+      "casino_page": "https://www.leovegas.nl/game/sweet-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 92.33,
+      "stated_as_printed": "Min. uitkeringspercentage (RTP) 92.33% · Max. uitkeringspercentage (RTP) 92.33% · LeoJackpot: Ja",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:35:45.889Z",
+        "2026-12-19T13:01:19.037Z"
+      ],
+      "page_sha256": "d9a31150208f93d87fd4026b0a39f72ba5d9c4c96e63429d61c4d3e1eba3ce16",
+      "own_jackpot": "LeoJackpot",
+      "casino_page": "https://www.leovegas.nl/game/wanted-dead-or-a-wild",
+      "archived_copy": null
+    }
+  ]
+}

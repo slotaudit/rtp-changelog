@@ -1,0 +1,60 @@
+{
+  "casino": "Betmaster",
+  "domain": "betmaster.co.uk",
+  "country": "united-kingdom",
+  "country_name": "United Kingdom",
+  "regulator": "Gambling Commission",
+  "licence_holder": "BM Solutions GB Ltd",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "RTP 96.71%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:58:16.889Z",
+        "2026-12-19T05:13:30.911Z"
+      ],
+      "page_sha256": "68b11d2c1af06912c35237e73639b43405eba97a625b5033d5b3a421a5f0f3e9",
+      "own_jackpot": null,
+      "casino_page": "https://betmaster.co.uk/en/slot/big-bass-splash-pragmatic-play",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 96.21,
+      "stated_as_printed": "RTP 96.21%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:58:25.403Z",
+        "2026-12-19T05:13:39.469Z"
+      ],
+      "page_sha256": "ad958bc31343afbb3de8e1d6040d8fd20a0c7cd2901945b4adc206ee629aa930",
+      "own_jackpot": null,
+      "casino_page": "https://betmaster.co.uk/en/slot/book-of-dead-playngo",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "RTP 96.50%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:58:03.056Z",
+        "2026-12-19T05:13:17.802Z"
+      ],
+      "page_sha256": "fa420747ac9fed150d07e0402652ad14a15464995cd6e116a489140f56271cf4",
+      "own_jackpot": null,
+      "casino_page": "https://betmaster.co.uk/en/slot/gates-of-olympus-pragmatic-play",
+      "archived_copy": null
+    }
+  ]
+}

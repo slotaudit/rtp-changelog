@@ -1,0 +1,28 @@
+{
+  "casino": "Vincitu",
+  "domain": "vincitu.it",
+  "country": "italy",
+  "country_name": "Italy",
+  "regulator": "ADM",
+  "licence_holder": "Vincitu' S.r.l.",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "RTP di circa 96,71%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:58:07.332Z",
+        "2026-12-19T12:04:26.131Z"
+      ],
+      "page_sha256": "779d0a26a9babe2ab9a154aa2cad15e0b4ae16e3f1e0746bb4161f1e37a438ea",
+      "own_jackpot": null,
+      "casino_page": "https://www.vincitu.it/casino/slot/gioco/big-bass-splash",
+      "archived_copy": null
+    }
+  ]
+}

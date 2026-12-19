@@ -1,0 +1,76 @@
+{
+  "casino": "PlayUZU",
+  "domain": "playuzu.es",
+  "country": "spain",
+  "country_name": "Spain",
+  "regulator": "DGOJ",
+  "licence_holder": "SKILL ON NET, SA",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.02,
+      "stated_as_printed": "RTP: 94.02%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:48:54.189Z",
+        "2026-12-19T12:04:05.282Z"
+      ],
+      "page_sha256": "289a5a13ab6027e29dddaf94c1b9d5cb3fc7d985961e9b58b0de144c3299a3a0",
+      "own_jackpot": null,
+      "casino_page": "https://www.playuzu.es/slots/big-bass-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 91,
+      "stated_as_printed": "RTP: 91.00%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:49:06.983Z",
+        "2026-12-19T12:04:18.108Z"
+      ],
+      "page_sha256": "a2a3e6ad3f6d17acbe9c7e70e0f7465d0b777fa379dbc0944632a11d2e0df916",
+      "own_jackpot": null,
+      "casino_page": "https://www.playuzu.es/slots/book-of-dead/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP: 94.50%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:48:45.000Z",
+        "2026-12-19T12:03:55.991Z"
+      ],
+      "page_sha256": "711b0f598e6dc26e27fe43f140d97a6e03f01bbaff99bc486268a86cf964df65",
+      "own_jackpot": null,
+      "casino_page": "https://www.playuzu.es/slots/gates-of-olympus/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.45,
+      "stated_as_printed": "RTP: 95.45%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:48:49.904Z",
+        "2026-12-19T12:04:00.720Z"
+      ],
+      "page_sha256": "6868990645c7cd88b21e335f3e318d473dbd532511ab1be514db5365e4f7ce9d",
+      "own_jackpot": null,
+      "casino_page": "https://www.playuzu.es/slots/sweet-bonanza/",
+      "archived_copy": null
+    }
+  ]
+}

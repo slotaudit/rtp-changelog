@@ -1,0 +1,108 @@
+{
+  "casino": "Swift Casino",
+  "domain": "swiftcasino.com/sv-se",
+  "country": "sweden",
+  "country_name": "Sweden",
+  "regulator": "Spelinspektionen",
+  "licence_holder": "Skill On Net Ltd",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "RTP 96.71%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:11:07.253Z",
+        "2026-12-16T04:12:17.890Z"
+      ],
+      "page_sha256": "8487614d9c40f98db33665ef802d9a22c281674cc5a68ad8f2b5a37a4f4bbae0",
+      "own_jackpot": null,
+      "casino_page": "https://www.swiftcasino.com/sv-se/spel/big-bass-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "RTP 96.71%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:11:12.678Z",
+        "2026-12-16T04:12:23.225Z"
+      ],
+      "page_sha256": "fd70000602615d89658b8c3c40420cc3d8fe8a289f91c6005494d93ba7ec9028",
+      "own_jackpot": null,
+      "casino_page": "https://www.swiftcasino.com/sv-se/spel/big-bass-splash/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 96.21,
+      "stated_as_printed": "RTP 96,21 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:07:05.853Z",
+        "2026-12-16T04:31:07.758Z"
+      ],
+      "page_sha256": "108a7c273eef5b77ccdc3cc3b117fd88039f97cf2f43f80ed852da58b5e68b30",
+      "own_jackpot": null,
+      "casino_page": "https://www.swiftcasino.com/sv-se/spel/book-of-dead/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "RTP 96.5%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:06:39.616Z",
+        "2026-12-16T04:30:41.568Z"
+      ],
+      "page_sha256": "dd0b9cb419d9ee31cdd42952fc8936517121746b013c5e2eba01eb0fe12dfcbe",
+      "own_jackpot": null,
+      "casino_page": "https://www.swiftcasino.com/sv-se/spel/gates-of-olympus/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "RTP 96.50%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:11:17.927Z",
+        "2026-12-16T04:12:28.453Z"
+      ],
+      "page_sha256": "40b12596d05c3bdad63d03dee2db6854000756779111b788804e19c39bfb789a",
+      "own_jackpot": null,
+      "casino_page": "https://www.swiftcasino.com/sv-se/spel/sugar-rush/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.51,
+      "stated_as_printed": "RTP 96.51%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:06:45.041Z",
+        "2026-12-16T04:30:46.936Z"
+      ],
+      "page_sha256": "26100258f742f8d75d2e0e455521b439e4353741124e75d75dc1fc8eab1b4313",
+      "own_jackpot": null,
+      "casino_page": "https://www.swiftcasino.com/sv-se/spel/sweet-bonanza/",
+      "archived_copy": null
+    }
+  ]
+}

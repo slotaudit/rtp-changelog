@@ -1,0 +1,124 @@
+{
+  "casino": "BingBong",
+  "domain": "bingbong.de",
+  "country": "germany",
+  "country_name": "Germany",
+  "regulator": "GGL",
+  "licence_holder": "DGGS Deutsche Gesellschaft für Glücksspiel mbH",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 92.05,
+      "stated_as_printed": "RTP 92.05 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:46:41.596Z",
+        "2026-12-16T03:56:46.226Z"
+      ],
+      "page_sha256": "4ffce5e6715034fcc5772e5f6bb815c26e9094820b87624834cd11209a5c6042",
+      "own_jackpot": null,
+      "casino_page": "https://www.bingbong.de/slots/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 92.05,
+      "stated_as_printed": "RTP 92.05 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:46:47.749Z",
+        "2026-12-16T03:56:52.294Z"
+      ],
+      "page_sha256": "b61ecff671c13af14d75a22de3b0f62f588f862f16858340bc578c509d03d44b",
+      "own_jackpot": null,
+      "casino_page": "https://www.bingbong.de/slots/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 91.25,
+      "stated_as_printed": "RTP 91.25 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:46:53.483Z",
+        "2026-12-16T03:56:57.938Z"
+      ],
+      "page_sha256": "3639523f301d077e3339f0f2868ca019a4f06987cb661d62e8ed0e330c1cc5af",
+      "own_jackpot": null,
+      "casino_page": "https://www.bingbong.de/slots/book-of-dead",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-ra-deluxe",
+      "slot": "Book of Ra deluxe",
+      "studio": "Greentube",
+      "stated_rtp": 94.26,
+      "stated_as_printed": "RTP 94.26 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T04:56:05.880Z",
+        "2026-12-16T05:59:19.667Z"
+      ],
+      "page_sha256": "5018ab6726e7d022bb1362eecaad1ef4edee5743b3a19bcdd0cf1e250b15ccd6",
+      "own_jackpot": null,
+      "casino_page": "https://www.bingbong.de/slots/book-of-ra-deluxe",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "candy-treasures",
+      "slot": "Candy Treasures",
+      "studio": null,
+      "stated_rtp": 86.36,
+      "stated_as_printed": "RTP 86.36 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T04:55:53.060Z",
+        "2026-12-16T05:59:06.923Z"
+      ],
+      "page_sha256": "fb1180b2da78d3751dd1a9f0bb70b51cc1270c7c85f740002b7a1fdf790744c2",
+      "own_jackpot": null,
+      "casino_page": "https://www.bingbong.de/slots/candy-treasures",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "down-the-chimney",
+      "slot": "Down the Chimney",
+      "studio": null,
+      "stated_rtp": 88.05,
+      "stated_as_printed": "RTP 88.05 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T04:56:00.214Z",
+        "2026-12-16T05:59:14.032Z"
+      ],
+      "page_sha256": "47feb85eeba1f0f5a0ab3bed42ee7193e3c9a0a798ff01b522bd3e247512ca11",
+      "own_jackpot": null,
+      "casino_page": "https://www.bingbong.de/slots/down-the-chimney",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 92.1,
+      "stated_as_printed": "RTP 92.1 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:46:27.660Z",
+        "2026-12-16T03:56:32.546Z"
+      ],
+      "page_sha256": "afd3ce2889d59b4d9c6710b07c2fc9749909a2d03ca8ce575fb095c8c4a2fc2e",
+      "own_jackpot": null,
+      "casino_page": "https://www.bingbong.de/slots/gates-of-olympus",
+      "archived_copy": null
+    }
+  ]
+}

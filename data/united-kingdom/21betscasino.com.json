@@ -1,0 +1,60 @@
+{
+  "casino": "21Bets",
+  "domain": "21betscasino.com",
+  "country": "united-kingdom",
+  "country_name": "United Kingdom",
+  "regulator": "Gambling Commission",
+  "licence_holder": "ProgressPlay Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96,
+      "stated_as_printed": "RTP 96%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:29:05.254Z",
+        "2026-12-16T05:13:33.730Z"
+      ],
+      "page_sha256": "6d93a9ac5bebbc9814e70d0e3d8aa3ed911b252ece8b69a52ee34867bf110d76",
+      "own_jackpot": null,
+      "casino_page": "https://www.21betscasino.com/slots/big-bass-splash/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 91.25,
+      "stated_as_printed": "RTP 91.25%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:29:09.821Z",
+        "2026-12-16T05:13:38.254Z"
+      ],
+      "page_sha256": "d703b4b8717d177374cedffcc041a38ebbc572d8ed20cbb02596780127a51d59",
+      "own_jackpot": null,
+      "casino_page": "https://www.21betscasino.com/slots/rich-wilde-and-the-book-of-dead/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "RTP 96.5%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:28:55.826Z",
+        "2026-12-16T05:13:24.409Z"
+      ],
+      "page_sha256": "5e8f16d0f786f90eb04c1c6ea94b3348658c1b69657b13a8ef398fdf064b201d",
+      "own_jackpot": null,
+      "casino_page": "https://www.21betscasino.com/slots/gates-of-olympus/",
+      "archived_copy": null
+    }
+  ]
+}

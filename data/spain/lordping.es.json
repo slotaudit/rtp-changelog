@@ -1,0 +1,156 @@
+{
+  "casino": "Lord Ping",
+  "domain": "lordping.es",
+  "country": "spain",
+  "country_name": "Spain",
+  "regulator": "DGOJ",
+  "licence_holder": "SKILL ON NET, SA",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "4-wolves-of-fortune",
+      "slot": "4 Wolves of Fortune",
+      "studio": null,
+      "stated_rtp": 94,
+      "stated_as_printed": "94 % RTP",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:52:16.105Z",
+        "2026-12-19T12:05:25.225Z"
+      ],
+      "page_sha256": "89dea5a71bd44606a3984db22b06468c7eed622fa6298c16a31ede083a1066a7",
+      "own_jackpot": null,
+      "casino_page": "https://www.lordping.es/tragaperras/4-wolves-of-fortune/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.02,
+      "stated_as_printed": "94,02 % RTP",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:46:07.930Z",
+        "2026-12-19T12:03:34.342Z"
+      ],
+      "page_sha256": "4297853cbaceb8f54a919a03a67d4ae07d2f3aea24f041f8248c4c9d4ef6597a",
+      "own_jackpot": null,
+      "casino_page": "https://www.lordping.es/online-slots/big-bass-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "94,6 % RTP",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:46:12.148Z",
+        "2026-12-19T12:03:38.598Z"
+      ],
+      "page_sha256": "459549841129ed7703dbf1f9da197f17ca7052d7799ba22ad18f5ce9cedfca11",
+      "own_jackpot": null,
+      "casino_page": "https://www.lordping.es/online-slots/big-bass-splash/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 91,
+      "stated_as_printed": "91 % RTP",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:46:20.580Z",
+        "2026-12-19T12:03:47.148Z"
+      ],
+      "page_sha256": "ef7fe507c899e2458bfebd8ace280830358a8c1ec006981dfaef5b28eccb2268",
+      "own_jackpot": null,
+      "casino_page": "https://www.lordping.es/online-slots/book-of-dead/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "94,5 % RTP",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:45:59.205Z",
+        "2026-12-19T12:03:25.546Z"
+      ],
+      "page_sha256": "ba31d2b28c187ed6fa148bfa083dc069812ec44be4930a6c25f6557ba35c57bb",
+      "own_jackpot": null,
+      "casino_page": "https://www.lordping.es/online-slots/gates-of-olympus/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gonzo-s-quest-megaways",
+      "slot": "Gonzo's Quest Megaways",
+      "studio": null,
+      "stated_rtp": 91,
+      "stated_as_printed": "91 % RTP",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:52:11.587Z",
+        "2026-12-19T12:05:20.764Z"
+      ],
+      "page_sha256": "6cc461cb177f3418f70bd5afde626ce84a7467a4b27fd5bcdf585efa86c0c327",
+      "own_jackpot": null,
+      "casino_page": "https://www.lordping.es/tragaperras/gonzos-quest-megaways/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "94,5 % RTP",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:46:16.362Z",
+        "2026-12-19T12:03:42.883Z"
+      ],
+      "page_sha256": "19757c4bf3321f33186f3818d0fab2ab1ec23eb0e714df1eced9e9aa5964cc2c",
+      "own_jackpot": null,
+      "casino_page": "https://www.lordping.es/online-slots/sugar-rush/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.45,
+      "stated_as_printed": "95,45 % RTP",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:46:03.687Z",
+        "2026-12-19T12:03:30.040Z"
+      ],
+      "page_sha256": "cd91424fdbe0c3c8eca11cc24ceca9110859fa4142a0164fcf8bd50ff4d56349",
+      "own_jackpot": null,
+      "casino_page": "https://www.lordping.es/online-slots/sweet-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "tikipop",
+      "slot": "TikiPop™",
+      "studio": "AvatarUX",
+      "stated_rtp": 96.1,
+      "stated_as_printed": "96,1 % RTP",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:52:20.349Z",
+        "2026-12-19T12:05:29.479Z"
+      ],
+      "page_sha256": "8df9d37ca7484a07bb27faafbcf7729e03c8e1125d157c0db6ca1526752eb468",
+      "own_jackpot": null,
+      "casino_page": "https://www.lordping.es/tragaperras/tikipop/",
+      "archived_copy": null
+    }
+  ]
+}

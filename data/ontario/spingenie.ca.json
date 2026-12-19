@@ -1,0 +1,140 @@
+{
+  "casino": "Spin Genie",
+  "domain": "spingenie.ca",
+  "country": "ontario",
+  "country_name": "Ontario",
+  "regulator": "iGaming Ontario",
+  "licence_holder": "Skill On Net Ltd.",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "The RTP for Big Bass Bonanza is 96.71% which is way above industry average.",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:51:39.110Z",
+        "2026-12-16T04:05:47.498Z"
+      ],
+      "page_sha256": "9d811cd122c97ef585a5f9149b5d187142b0516ce3a65f934c1474d1b7bca9f9",
+      "own_jackpot": null,
+      "casino_page": "https://on.spingenie.ca/slots/big-bass-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "The RTP for Big Bass Splash is 96.71% which is above the industry average.",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:51:44.987Z",
+        "2026-12-16T04:05:53.411Z"
+      ],
+      "page_sha256": "ce71d8554617a37aee53daa512435e868236bb7a4f1df65e816f90126fa54a1b",
+      "own_jackpot": null,
+      "casino_page": "https://on.spingenie.ca/slots/big-bass-splash/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 96.21,
+      "stated_as_printed": "The Book of Dead slot online features a return to player (RTP) percentage of 96.21%, offering players a solid chance of favorable returns.",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:51:56.658Z",
+        "2026-12-16T04:06:05.230Z"
+      ],
+      "page_sha256": "ae3586f1f8f07cf7c6d8dd1b88a1ee1757daf9378002aedcf785fe08ebd07063",
+      "own_jackpot": null,
+      "casino_page": "https://on.spingenie.ca/slots/book-of-dead/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "eye-of-horus",
+      "slot": "Eye of Horus",
+      "studio": "Blueprint Gaming",
+      "stated_rtp": 96.31,
+      "stated_as_printed": "The RTP of this online game is 96.31%.",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:34:53.061Z",
+        "2026-12-16T04:39:09.580Z"
+      ],
+      "page_sha256": "6dda405557050b8750023823af679b7c085a10c1c89f1bf3fe52eab5031568d1",
+      "own_jackpot": null,
+      "casino_page": "https://on.spingenie.ca/slots/eye-of-horus/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "The RTP for Gates of Olympus is 96.50% which is above the industry average.",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:51:26.988Z",
+        "2026-12-16T04:05:34.868Z"
+      ],
+      "page_sha256": "b32661e153c6339a605fac265cbb14f4a2f8bff96df231dd58b2dc6793017443",
+      "own_jackpot": null,
+      "casino_page": "https://on.spingenie.ca/slots/gates-of-olympus/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.24,
+      "stated_as_printed": "The RTP of Sugar Rush is 95.24 which is market average.",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:51:50.822Z",
+        "2026-12-16T04:05:59.308Z"
+      ],
+      "page_sha256": "38a1bb7a32326e781376e9b2734849fe0883459997383f71c3e18100dd4ccc2f",
+      "own_jackpot": null,
+      "casino_page": "https://on.spingenie.ca/slots/sugar-rush/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.49,
+      "stated_as_printed": "The RTP for Sweet Bonanza is 96.49% which is above the industry average.",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:51:33.161Z",
+        "2026-12-16T04:05:41.380Z"
+      ],
+      "page_sha256": "e85f812ca9335ffffe75a7d6232e44563ac1d04d9c88213840d7d1e5c12beb88",
+      "own_jackpot": null,
+      "casino_page": "https://on.spingenie.ca/slots/sweet-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 96.38,
+      "stated_as_printed": "The Return To Player Rate of this slot is 96.38%.",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:52:02.513Z",
+        "2026-12-16T04:06:11.059Z"
+      ],
+      "page_sha256": "8032f04d6097f80df7744ec1e49fd6e307ccb0bdd52f78aee7bb107e45a73758",
+      "own_jackpot": null,
+      "casino_page": "https://on.spingenie.ca/slots/wanted-dead-or-a-wild/",
+      "archived_copy": null
+    }
+  ]
+}

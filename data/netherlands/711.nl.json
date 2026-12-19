@@ -1,0 +1,76 @@
+{
+  "casino": "711",
+  "domain": "711.nl",
+  "country": "netherlands",
+  "country_name": "Netherlands",
+  "regulator": "Kansspelautoriteit",
+  "licence_holder": "711 B.V.",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "RTP 96,71%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:43:53.277Z",
+        "2026-12-19T13:02:39.633Z"
+      ],
+      "page_sha256": "35d7e246636c10f367b296992652df671b1f0c275550090c61b5385a8c73f2ab",
+      "own_jackpot": null,
+      "casino_page": "https://www.711.nl/casino/pragmatic-play/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "RTP 96,71%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:43:59.888Z",
+        "2026-12-19T13:02:44.017Z"
+      ],
+      "page_sha256": "fd2887d0d94bfd3fb3719e3aebce3d4abfc4c789b499616a345a456c29a0518d",
+      "own_jackpot": null,
+      "casino_page": "https://www.711.nl/casino/pragmatic-play/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "📈 RTP 96,50 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:43:46.742Z",
+        "2026-12-19T13:02:35.113Z"
+      ],
+      "page_sha256": "16ec4a3c06c9debe8180995f59dfabc391e57bfc466fe566f4f13822268e9aff",
+      "own_jackpot": null,
+      "casino_page": "https://www.711.nl/casino/pragmatic-play/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "razor-shark",
+      "slot": "Razor Shark",
+      "studio": "Push Gaming",
+      "stated_rtp": 96.7,
+      "stated_as_printed": "📈 RTP 96,70 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:44:19.603Z",
+        "2026-12-19T13:02:52.765Z"
+      ],
+      "page_sha256": "a50f8d32a1cb28e700376ae977af324d9d2ccc4dd4ae18389d08ad3fb8987005",
+      "own_jackpot": null,
+      "casino_page": "https://www.711.nl/casino/push-gaming/razor-shark",
+      "archived_copy": null
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "casino": "London.bet",
+  "domain": "london.bet",
+  "country": "united-kingdom",
+  "country_name": "United Kingdom",
+  "regulator": "Gambling Commission",
+  "licence_holder": "Thistle Bet Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.02,
+      "stated_as_printed": "RTP (Return to Player): 94.02%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:47:45.762Z",
+        "2026-12-16T05:26:00.292Z"
+      ],
+      "page_sha256": "d85a7a1e81a7e415e921d48757764572cdcccb85200ce9d2450a8f3438aa191e",
+      "own_jackpot": null,
+      "casino_page": "https://london.bet/casino/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "RTP: 94.6%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:47:50.296Z",
+        "2026-12-16T05:26:04.832Z"
+      ],
+      "page_sha256": "56d7bb7de361e98d2d956724d0720e34320f3d5bdb842b57f40a6b6009e47ef6",
+      "own_jackpot": null,
+      "casino_page": "https://london.bet/casino/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP (Return to Player): 94.5%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:47:33.957Z",
+        "2026-12-16T05:25:49.915Z"
+      ],
+      "page_sha256": "02114462a88aabfa34377f0a6107eb132d80e14c3f86ce6498459b5ba8e580c1",
+      "own_jackpot": null,
+      "casino_page": "https://london.bet/casino/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.5,
+      "stated_as_printed": "RTP (Return to Player): 95.5%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:47:40.064Z",
+        "2026-12-16T05:25:55.757Z"
+      ],
+      "page_sha256": "7ba01cf8d4c003ac6a13c576865fc5ab7bf6e20c8197dd177b91b3fcc2b7cc90",
+      "own_jackpot": null,
+      "casino_page": "https://london.bet/casino/sweet-bonanza",
+      "archived_copy": null
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "casino": "Jacks.nl",
+  "domain": "jacks.nl",
+  "country": "netherlands",
+  "country_name": "Netherlands",
+  "regulator": "Kansspelautoriteit",
+  "licence_holder": "JOI Gaming Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.67,
+      "stated_as_printed": "RTP 95,67%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:41:25.845Z",
+        "2026-12-19T13:02:04.564Z"
+      ],
+      "page_sha256": "463043d411eaaeaed67ca370b0136e25607ff9b03ff3041c6bad53af2a991d2b",
+      "own_jackpot": null,
+      "casino_page": "https://jacks.nl/casino/slots/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.67,
+      "stated_as_printed": "RTP 95,67%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:41:39.740Z",
+        "2026-12-19T13:02:15.724Z"
+      ],
+      "page_sha256": "b201651c9917fe5cf40ff4ee1e2ff23959857b0c3f61f115d05a196b8809fa17",
+      "own_jackpot": null,
+      "casino_page": "https://jacks.nl/casino/slots/big-bass-splash",
+      "archived_copy": null
+    }
+  ]
+}

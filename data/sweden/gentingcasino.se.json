@@ -1,0 +1,76 @@
+{
+  "casino": "Genting Casino",
+  "domain": "gentingcasino.se",
+  "country": "sweden",
+  "country_name": "Sweden",
+  "regulator": "Spelinspektionen",
+  "licence_holder": "Skill On Net Ltd",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 91,
+      "stated_as_printed": "RTP 91 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:02:03.134Z",
+        "2026-12-16T04:03:17.794Z"
+      ],
+      "page_sha256": "d2a1a04510796a589777d875718efe32c6faf892e4b87ec4510dfbdb9d2d03cb",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.se/casino/book-of-dead/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "orient-express",
+      "slot": "Orient Express",
+      "studio": "Yggdrasil",
+      "stated_rtp": 96.2,
+      "stated_as_printed": "RTP 96,2 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:20:34.325Z",
+        "2026-12-16T04:21:34.594Z"
+      ],
+      "page_sha256": "a221a1da93a8ad7ec421a2baf5fde5f24cd7e680bd6cd66f52da73e57d021a9c",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.se/online-spelautomater/orient-express/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "tikipop",
+      "slot": "TikiPop™",
+      "studio": "AvatarUX",
+      "stated_rtp": 96.1,
+      "stated_as_printed": "RTP 96,1 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:19:53.891Z",
+        "2026-12-16T04:21:04.498Z"
+      ],
+      "page_sha256": "ccf4b5b1e0beb6d5cb603c490ee156728b9e6c483c7ed2c2c12a3cc6d40ac521",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.se/online-spelautomater/tikipop/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "vault-raiders-doublemax",
+      "slot": "Vault Raiders DoubleMax™",
+      "studio": "Bulletproof",
+      "stated_rtp": 94,
+      "stated_as_printed": "RTP 94 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:20:29.140Z",
+        "2026-12-16T04:21:29.689Z"
+      ],
+      "page_sha256": "0cea4e7699dbc9008a3be767c722207213bcd9cd8a92885bfc1f3c7f656c818c",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.se/online-spelautomater/vault-raiders-doublemax/",
+      "archived_copy": null
+    }
+  ]
+}

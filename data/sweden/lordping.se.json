@@ -1,0 +1,28 @@
+{
+  "casino": "Lord Ping",
+  "domain": "lordping.se",
+  "country": "sweden",
+  "country_name": "Sweden",
+  "regulator": "Spelinspektionen",
+  "licence_holder": "Skill On Net Ltd",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 91,
+      "stated_as_printed": "91 % Return to Player",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:02:08.443Z",
+        "2026-12-16T04:03:23.162Z"
+      ],
+      "page_sha256": "ab68be348f72b6469d33a3397ef32bd4813a349de9d9c8f70aee2b9d75f536d8",
+      "own_jackpot": null,
+      "casino_page": "https://www.lordping.se/online-slots/book-of-dead/",
+      "archived_copy": null
+    }
+  ]
+}

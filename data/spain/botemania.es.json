@@ -1,0 +1,124 @@
+{
+  "casino": "Botemania",
+  "domain": "botemania.es",
+  "country": "spain",
+  "country_name": "Spain",
+  "regulator": "DGOJ",
+  "licence_holder": "GAMESYS SPAIN, S.A.",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.67,
+      "stated_as_printed": "Porcentaje de Retorno al Jugador (RTP): 95,67 %",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:40:56.861Z",
+        "2026-12-19T12:02:45.572Z"
+      ],
+      "page_sha256": "3f4162e7bac3a1849cdeed2416c4579d9d1ad2a3ef5b7fafdaaf26fcece5aae7",
+      "own_jackpot": null,
+      "casino_page": "https://www.botemania.es/juegos/slots-online/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "Porcentaje de Retorno al Jugador (RTP): 94,60 %",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:41:00.995Z",
+        "2026-12-19T12:02:50.086Z"
+      ],
+      "page_sha256": "3e84945c17e0df8b5b605a02a0d06c863c996c46f5f15a5eab7d5dccf125ee41",
+      "own_jackpot": null,
+      "casino_page": "https://www.botemania.es/juegos/slots-online/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "crabbin-for-cash-extra-big-catch",
+      "slot": "Crabbin' For Cash Extra Big Catch",
+      "studio": null,
+      "stated_rtp": 95,
+      "stated_as_printed": "Porcentaje de retorno al jugador (RTP): 95.00%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:52:03.353Z",
+        "2026-12-19T12:05:12.531Z"
+      ],
+      "page_sha256": "c5c22ca4eb6d6df72d1d4eca2eeb9366629abac826d84b9f014cbbeb3986e337",
+      "own_jackpot": null,
+      "casino_page": "https://www.botemania.es/juegos/slots-online/crabbin-for-cash-extra-big-catch",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.05,
+      "stated_as_printed": "Porcentaje de Retorno al Jugador (RTP): 94,05 %.",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:40:48.382Z",
+        "2026-12-19T12:02:37.100Z"
+      ],
+      "page_sha256": "724fa92e3767afcec0a5b32015145aaf3a4f2dbff5f92856fc5d4ec915223849",
+      "own_jackpot": null,
+      "casino_page": "https://www.botemania.es/juegos/slots-online/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "medusa-queen-of-stone",
+      "slot": "Medusa: Queen of Stone",
+      "studio": null,
+      "stated_rtp": 92.1,
+      "stated_as_printed": "Porcentaje de retorno al jugador (RTP): 92,10%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:52:07.469Z",
+        "2026-12-19T12:05:16.648Z"
+      ],
+      "page_sha256": "4e6a7fe7daa6f8195370b0023dd443814bd14999a5c3516a4b8af85664d154fa",
+      "own_jackpot": null,
+      "casino_page": "https://www.botemania.es/juegos/slots-online/medusa-queen-of-stone",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "rick-and-morty-megaways",
+      "slot": "Rick and Morty Megaways",
+      "studio": null,
+      "stated_rtp": 96.55,
+      "stated_as_printed": "Porcentaje de Retorno al Jugador (RTP): 96,55 %.",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:51:59.120Z",
+        "2026-12-19T12:05:08.232Z"
+      ],
+      "page_sha256": "00d5bf5ee8331200a481166b804e0f885bc8d6402505ff59d9e529d524c42624",
+      "own_jackpot": null,
+      "casino_page": "https://www.botemania.es/juegos/slots-online/rick-and-morty-megaways",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.45,
+      "stated_as_printed": "Porcentaje de Retorno al Jugador (RTP): 94,45 %",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:40:52.744Z",
+        "2026-12-19T12:02:41.459Z"
+      ],
+      "page_sha256": "c65d6fc0e99c237f5ed57b835c8ad4af0d03dbdfc5244b059e8a1716c4049ef8",
+      "own_jackpot": null,
+      "casino_page": "https://www.botemania.es/juegos/slots-online/sweet-bonanza",
+      "archived_copy": null
+    }
+  ]
+}

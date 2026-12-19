@@ -1,0 +1,156 @@
+{
+  "casino": "Momang Casino",
+  "domain": "momangcasino.se",
+  "country": "sweden",
+  "country_name": "Sweden",
+  "regulator": "Spelinspektionen",
+  "licence_holder": "Svenska Spel Sport & Casino AB",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.02,
+      "stated_as_printed": "RTP 94.02%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:09:38.162Z",
+        "2026-12-16T04:10:50.044Z"
+      ],
+      "page_sha256": "16e19f5a3a7d8724cfbbc5cfb3e926370da1073c13e64bd0b35c874d252f3e5e",
+      "own_jackpot": null,
+      "casino_page": "https://www.momangcasino.se/info/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "RTP 94.6%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:09:43.216Z",
+        "2026-12-16T04:10:54.985Z"
+      ],
+      "page_sha256": "9dea064a77ffe2fbc8b2d175522178084d4c4e88eb058a196efc3e215d442f70",
+      "own_jackpot": null,
+      "casino_page": "https://www.momangcasino.se/info/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 94.25,
+      "stated_as_printed": "RTP 94.25%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:09:53.309Z",
+        "2026-12-16T04:11:04.881Z"
+      ],
+      "page_sha256": "17b11f25a959752e17977755efee74ecdc51de59fba6488db5bb6d12b8c3660d",
+      "own_jackpot": null,
+      "casino_page": "https://www.momangcasino.se/info/book-of-dead",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94.5%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:09:27.368Z",
+        "2026-12-16T04:10:39.348Z"
+      ],
+      "page_sha256": "4321e52d57a54c0e8b514c197d5d4c6c880c7c60f5dc38d3813358fead3a0066",
+      "own_jackpot": null,
+      "casino_page": "https://www.momangcasino.se/info/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "razor-shark",
+      "slot": "Razor Shark",
+      "studio": "Push Gaming",
+      "stated_rtp": 94.06,
+      "stated_as_printed": "RTP 94.06%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:10:08.292Z",
+        "2026-12-16T04:11:19.742Z"
+      ],
+      "page_sha256": "de9e04554d683561f745e40870f373922af8695e1db829d9f507470c30dcf67e",
+      "own_jackpot": null,
+      "casino_page": "https://www.momangcasino.se/info/razor-shark",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "san-quentin-xways",
+      "slot": "San Quentin xWays®",
+      "studio": "Nolimit City",
+      "stated_rtp": 94.11,
+      "stated_as_printed": "RTP 94.11%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:10:03.274Z",
+        "2026-12-16T04:11:14.852Z"
+      ],
+      "page_sha256": "09fddb9d9d3d99f948d0b4c2cd541a46ba1a5257fa5af04ae121cb4e14a08744",
+      "own_jackpot": null,
+      "casino_page": "https://www.momangcasino.se/info/san-quentin",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94.5%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:09:48.300Z",
+        "2026-12-16T04:10:59.978Z"
+      ],
+      "page_sha256": "3f1cc826599ce01b4a8531158432b9f1a5ebfcb3b31b17a0448b1b8110f597fe",
+      "own_jackpot": null,
+      "casino_page": "https://www.momangcasino.se/info/sugar-rush",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.45,
+      "stated_as_printed": "RTP 95.45%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:09:33.036Z",
+        "2026-12-16T04:10:44.988Z"
+      ],
+      "page_sha256": "68a09b362822f611be7908cf29a605fb003ff3caaccf9c8349d961aeac170d49",
+      "own_jackpot": null,
+      "casino_page": "https://www.momangcasino.se/info/sweet-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 94.55,
+      "stated_as_printed": "RTP 94.55%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:09:58.254Z",
+        "2026-12-16T04:11:09.853Z"
+      ],
+      "page_sha256": "8f2d865c25fdbea95555c5e5d77871c0697010018eaa60ea5607c7796b241313",
+      "own_jackpot": null,
+      "casino_page": "https://www.momangcasino.se/info/wanted-dead-or-a-wild",
+      "archived_copy": null
+    }
+  ]
+}

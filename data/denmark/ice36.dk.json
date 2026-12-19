@@ -1,0 +1,172 @@
+{
+  "casino": "ICE36",
+  "domain": "ice36.dk",
+  "country": "denmark",
+  "country_name": "Denmark",
+  "regulator": "Spillemyndigheden",
+  "licence_holder": "Skill on Net Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.02,
+      "stated_as_printed": "RTP 94,02 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:03:28.899Z",
+        "2026-12-16T04:27:34.478Z"
+      ],
+      "page_sha256": "426965e6ceb0789a7d30102ecf9a0f8ea299ec1a2272a3d7092c50e774ce468b",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.dk/slots-jackpots/big-bass-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "RTP 94,6 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:03:33.981Z",
+        "2026-12-16T04:27:39.356Z"
+      ],
+      "page_sha256": "888f72422d359330bd3fa5dcae485370127a6861d01b31bdc8201285e9412694",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.dk/slots-jackpots/big-bass-splash/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-books",
+      "slot": "Book of Books",
+      "studio": "Peter & Sons",
+      "stated_rtp": 94,
+      "stated_as_printed": "RTP 94 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:21:10.597Z",
+        "2026-12-16T04:32:25.821Z"
+      ],
+      "page_sha256": "efa299cbde1d50284cbd3793f43456871535b73194ef342f70c01aa67e4b714e",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.dk/spillemaskiner/book-of-books/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 91,
+      "stated_as_printed": "RTP 91 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:03:44.092Z",
+        "2026-12-16T04:27:49.105Z"
+      ],
+      "page_sha256": "9def50581fd0cb82c19a416dba86b76fb1fb453b1cf3194796329646016f9282",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.dk/slots-jackpots/book-of-dead/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94,5 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:03:18.148Z",
+        "2026-12-16T04:27:24.437Z"
+      ],
+      "page_sha256": "495248c4aaa09bb7c6e7da50b7b09d7072409d51158d5217dedc76a9733b72cc",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.dk/slots-jackpots/gates-of-olympus/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "jokers-jewels-slot",
+      "slot": "Joker's Jewels",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "RTP 96,5 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:21:16.156Z",
+        "2026-12-16T04:32:30.924Z"
+      ],
+      "page_sha256": "fd2d5620ea454bbacf73e51c607fe84e5a04cd813990aed13cbb89a199b85894",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.dk/spillemaskiner/jokers-jewels/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "legacy-of-dead",
+      "slot": "Legacy of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 91.51,
+      "stated_as_printed": "RTP 91,51 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:21:21.691Z",
+        "2026-12-16T04:32:35.925Z"
+      ],
+      "page_sha256": "d6f4a185bc838121af458023fef4203660cca08765b0699d78bc57abc2028589",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.dk/spillemaskiner/legacy-of-dead/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "razor-shark",
+      "slot": "Razor Shark",
+      "studio": "Push Gaming",
+      "stated_rtp": 95,
+      "stated_as_printed": "RTP 95 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:03:49.183Z",
+        "2026-12-16T04:27:53.952Z"
+      ],
+      "page_sha256": "4c2712ec044a562394c8f9961e21ff570f30a0b17baea7294f0397e2d9a5fe0d",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.dk/slots-jackpots/razor-shark/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94,5 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:03:39.013Z",
+        "2026-12-16T04:27:44.209Z"
+      ],
+      "page_sha256": "252a7bcbd43cebebd318247dbc97a342df91fd4b54d7e46923541690a87fb0e4",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.dk/slots-jackpots/sugar-rush/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.45,
+      "stated_as_printed": "RTP 95,45 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:03:23.671Z",
+        "2026-12-16T04:27:29.563Z"
+      ],
+      "page_sha256": "c927a935048bdb8239318281c461b25d2ecbe42171358639f190e4b42b58c658",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.dk/slots-jackpots/sweet-bonanza/",
+      "archived_copy": null
+    }
+  ]
+}

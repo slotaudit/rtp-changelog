@@ -1,0 +1,76 @@
+{
+  "casino": "Betty",
+  "domain": "betty.ca",
+  "country": "ontario",
+  "country_name": "Ontario",
+  "regulator": "iGaming Ontario",
+  "licence_holder": "Betty Gaming CA, Ltd",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.67,
+      "stated_as_printed": "RTP 95.67",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:26:14.825Z",
+        "2026-12-16T04:38:04.200Z"
+      ],
+      "page_sha256": "d2978623cd2faec7d90db1db5bcf73f8b03bcf6a22781eab0e5a70088ffe4af0",
+      "own_jackpot": null,
+      "casino_page": "https://betty.ca/games/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "eruption-blaze-cashingo-rumble",
+      "slot": "Eruption Blaze CASHINGO Rumble",
+      "studio": null,
+      "stated_rtp": 94,
+      "stated_as_printed": "RTP 94",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:34:59.281Z",
+        "2026-12-16T04:38:49.940Z"
+      ],
+      "page_sha256": "ad99413f1568e8b307a1df4249790fd4ca8860c041a961c3bfa67bae7011314d",
+      "own_jackpot": null,
+      "casino_page": "https://betty.ca/games/eruption-blaze-cashingo-rumble",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94.5",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:26:00.866Z",
+        "2026-12-16T04:37:50.368Z"
+      ],
+      "page_sha256": "9aeb1dc47ac70638b880e79293e47d8d1ee0b97a6716193b1503b3f662db8079",
+      "own_jackpot": null,
+      "casino_page": "https://betty.ca/games/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94.5",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:26:27.974Z",
+        "2026-12-16T04:38:17.283Z"
+      ],
+      "page_sha256": "0d6bb1418236d55a53ecdb832349a2396dddd3010aac66bb0fc4b2f117e80473",
+      "own_jackpot": null,
+      "casino_page": "https://betty.ca/games/sugar-rush",
+      "archived_copy": null
+    }
+  ]
+}

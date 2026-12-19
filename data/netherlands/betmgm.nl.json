@@ -1,0 +1,140 @@
+{
+  "casino": "BetMGM",
+  "domain": "betmgm.nl",
+  "country": "netherlands",
+  "country_name": "Netherlands",
+  "regulator": "Kansspelautoriteit",
+  "licence_holder": "21 Heads Up Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 92.05,
+      "stated_as_printed": "Min. uitkeringspercentage (RTP) 92.05% · Max. uitkeringspercentage (RTP) 92.05% · MGM MILLIONS: Ja",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:36:03.890Z",
+        "2026-12-19T13:01:34.099Z"
+      ],
+      "page_sha256": "4446243b995f96e84e2b2b5583d378db162fb128037c215303d4d3cffe0b4a93",
+      "own_jackpot": "MGM MILLIONS",
+      "casino_page": "https://www.betmgm.nl/casino/slots/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "Min. uitkeringspercentage (RTP) 94.60% · Max. uitkeringspercentage (RTP) 94.60% · MGM MILLIONS: Ja",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:36:09.987Z",
+        "2026-12-19T13:01:39.074Z"
+      ],
+      "page_sha256": "c63efa554294147940eeff80f2175e10e1ae6d0ff22f8a894201c3656ef7d902",
+      "own_jackpot": "MGM MILLIONS",
+      "casino_page": "https://www.betmgm.nl/casino/slots/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "Min. uitkeringspercentage (RTP) 94.50% · Max. uitkeringspercentage (RTP) 94.50% · MGM MILLIONS: Ja",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:35:52.085Z",
+        "2026-12-19T13:01:23.665Z"
+      ],
+      "page_sha256": "9d60caa136425d91fb662c41b0ca7905e99d5cf406db89585a6d17cedc7c8cc3",
+      "own_jackpot": "MGM MILLIONS",
+      "casino_page": "https://www.betmgm.nl/casino/slots/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "razor-shark",
+      "slot": "Razor Shark",
+      "studio": "Push Gaming",
+      "stated_rtp": 94.06,
+      "stated_as_printed": "Min. uitkeringspercentage (RTP) 94.06% · Max. uitkeringspercentage (RTP) 94.06% · MGM MILLIONS: Ja",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:36:28.985Z",
+        "2026-12-19T13:01:49.235Z"
+      ],
+      "page_sha256": "ddab4bf2e3849ac1c566109bf23ef73f8e654d1ad7a1159a8dd7eec08a19269d",
+      "own_jackpot": "MGM MILLIONS",
+      "casino_page": "https://www.betmgm.nl/casino/slots/razor-shark",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "san-quentin-xways",
+      "slot": "San Quentin xWays®",
+      "studio": "Nolimit City",
+      "stated_rtp": 94.11,
+      "stated_as_printed": "Min. uitkeringspercentage (RTP) 94.11% · Max. uitkeringspercentage (RTP) 94.11% · MGM MILLIONS: Ja",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:36:34.912Z",
+        "2026-12-19T13:01:54.258Z"
+      ],
+      "page_sha256": "224c7d0918ca3a7adf0fda56a305131f340c794ddc2e27e0f2191fa6aa90a298",
+      "own_jackpot": "MGM MILLIONS",
+      "casino_page": "https://www.betmgm.nl/casino/slots/san-quentin-xways",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 87,
+      "stated_as_printed": "Min. uitkeringspercentage (RTP) 87.00% · Max. uitkeringspercentage (RTP) 87.00% · MGM MILLIONS: Ja",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:36:16.126Z",
+        "2026-12-19T13:01:44.097Z"
+      ],
+      "page_sha256": "1b75af839ae0348b6622f5e565bfb8550fca40a42cd7a894324b2f272a04b3a6",
+      "own_jackpot": "MGM MILLIONS",
+      "casino_page": "https://www.betmgm.nl/casino/slots/sugar-rush",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 92.04,
+      "stated_as_printed": "Min. uitkeringspercentage (RTP) 92.04% · Max. uitkeringspercentage (RTP) 92.04% · MGM MILLIONS: Ja",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:35:58.062Z",
+        "2026-12-19T13:01:29.064Z"
+      ],
+      "page_sha256": "f2807771ab536abad0e68ff57d35c11c60716c0acbea60ef21001828ef56fc06",
+      "own_jackpot": "MGM MILLIONS",
+      "casino_page": "https://www.betmgm.nl/casino/slots/sweet-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 92.33,
+      "stated_as_printed": "Min. uitkeringspercentage (RTP) 92.33% · Max. uitkeringspercentage (RTP) 92.33% · MGM MILLIONS: Ja",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:36:41.014Z",
+        "2026-12-19T13:01:59.280Z"
+      ],
+      "page_sha256": "0920378756d690a16a3b191e083ce7972fa9c65bf038f73f3b8093cd340a727f",
+      "own_jackpot": "MGM MILLIONS",
+      "casino_page": "https://www.betmgm.nl/casino/slots/wanted-dead-or-a-wild",
+      "archived_copy": null
+    }
+  ]
+}

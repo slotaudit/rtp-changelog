@@ -1,0 +1,124 @@
+{
+  "casino": "Monopoly Casino",
+  "domain": "monopolycasino.es",
+  "country": "spain",
+  "country_name": "Spain",
+  "regulator": "DGOJ",
+  "licence_holder": "GAMES SPAIN OPERATIONS, S.A.",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "Porcentaje de Retorno al Jugador (RTP): 94,60 %",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:40:40.163Z",
+        "2026-12-19T12:02:28.856Z"
+      ],
+      "page_sha256": "3d675de5a88f26b1f165d36569d8817bc2b2a4608a7cf3c4a4fb18cfc9e0f6b8",
+      "own_jackpot": null,
+      "casino_page": "https://www.monopolycasino.es/juegos/slots-online/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "Porcentaje de Retorno al Jugador (RTP): 94,60 %",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:40:44.265Z",
+        "2026-12-19T12:02:32.959Z"
+      ],
+      "page_sha256": "833290017fb9d266e6e60dc82e7f6158e222bd9ad8dfc89b8a8334be7b0223d9",
+      "own_jackpot": null,
+      "casino_page": "https://www.monopolycasino.es/juegos/slots-online/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.05,
+      "stated_as_printed": "Porcentaje de Retorno al Jugador (RTP): 94,05 %.",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:40:31.282Z",
+        "2026-12-19T12:02:20.389Z"
+      ],
+      "page_sha256": "a46f88003c524558ac674dcca1dc3dd5f6d8c3721f65c7a59351f6fe56ef42cd",
+      "own_jackpot": null,
+      "casino_page": "https://www.monopolycasino.es/juegos/slots-online/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "monopoly-al-bolsillo",
+      "slot": "MONOPOLY Al Bolsillo",
+      "studio": null,
+      "stated_rtp": 96.9,
+      "stated_as_printed": "Porcentaje de Retorno al Jugador: 96,90%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:51:46.669Z",
+        "2026-12-19T12:04:55.598Z"
+      ],
+      "page_sha256": "42df511082a0fb51eb47cdcee02c5b4afe1381cd1cd324e26d942724275211d9",
+      "own_jackpot": null,
+      "casino_page": "https://www.monopolycasino.es/juegos/slots-online/monopoly-al-bolsillo",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "monopoly-ciudad-de-londres",
+      "slot": "MONOPOLY Ciudad de Londres",
+      "studio": null,
+      "stated_rtp": 95.72,
+      "stated_as_printed": "Porcentaje de retorno al jugador (RTP): 95,72 %.",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:51:50.900Z",
+        "2026-12-19T12:04:59.952Z"
+      ],
+      "page_sha256": "b8bf3fcb57efcc4eb6a4afa55a85612641ace4d26c7e8841bc997c66b096b254",
+      "own_jackpot": null,
+      "casino_page": "https://www.monopolycasino.es/juegos/slots-online/monopoly-ciudad-de-londres",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "monopoly-ganancias-a-tutiplen",
+      "slot": "MONOPOLY Ganancias a Tutiplen",
+      "studio": null,
+      "stated_rtp": 95.9,
+      "stated_as_printed": "Porcentaje de Retorno al Jugador (RTP): 95,90%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:51:55.020Z",
+        "2026-12-19T12:05:04.118Z"
+      ],
+      "page_sha256": "8e536d8588008e5a94f381dd0310ec5b11ec78aee6c7763393f8f82c8397bc32",
+      "own_jackpot": null,
+      "casino_page": "https://www.monopolycasino.es/juegos/slots-online/monopoly-ganancias-a-tutiplen",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.45,
+      "stated_as_printed": "Porcentaje de Retorno al Jugador (RTP): 94,45 %",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:40:36.054Z",
+        "2026-12-19T12:02:24.740Z"
+      ],
+      "page_sha256": "5ff00c3ed7b8f6669285637e7c0db517a606ba74e48e7bcaf116044d74d1f851",
+      "own_jackpot": null,
+      "casino_page": "https://www.monopolycasino.es/juegos/slots-online/sweet-bonanza",
+      "archived_copy": null
+    }
+  ]
+}

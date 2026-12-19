@@ -1,0 +1,76 @@
+{
+  "casino": "Betwright",
+  "domain": "betwright.com",
+  "country": "united-kingdom",
+  "country_name": "United Kingdom",
+  "regulator": "Gambling Commission",
+  "licence_holder": "Onyx Gaming Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.02,
+      "stated_as_printed": "Game RTP: 94.02%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:47:06.850Z",
+        "2026-12-16T05:25:26.970Z"
+      ],
+      "page_sha256": "eb6974ce8d7c7cac236a98ee472b252f489f0c3089a916d8ef5e2f5f299d2a50",
+      "own_jackpot": null,
+      "casino_page": "https://betwright.com/casino/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "RTP: 94.6%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:47:11.379Z",
+        "2026-12-16T05:25:31.525Z"
+      ],
+      "page_sha256": "dde7d90c0b44202d5f0ef097216fa3cfbc81cb97bf647f41332010b7de5445cd",
+      "own_jackpot": null,
+      "casino_page": "https://betwright.com/casino/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "94.5% RTP",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:46:57.052Z",
+        "2026-12-16T05:25:17.335Z"
+      ],
+      "page_sha256": "1cb7c3d4d81fe4fc8b8d999cea684cc83daf6bf02ce5d5dce8ea13c5c866c041",
+      "own_jackpot": null,
+      "casino_page": "https://betwright.com/casino/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP: 94.5%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:47:16.036Z",
+        "2026-12-16T05:25:36.276Z"
+      ],
+      "page_sha256": "846ed5a4be76f84b945ff2771a832eb9da958c3e380072f2fe7c34dd17c88677",
+      "own_jackpot": null,
+      "casino_page": "https://betwright.com/casino/sugar-rush",
+      "archived_copy": null
+    }
+  ]
+}

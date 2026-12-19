@@ -1,0 +1,172 @@
+{
+  "casino": "Genting Casino",
+  "domain": "gentingcasino.dk",
+  "country": "denmark",
+  "country_name": "Denmark",
+  "regulator": "Spillemyndigheden",
+  "licence_holder": "Skill on Net Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.02,
+      "stated_as_printed": "RTP 94,02 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:02:53.560Z",
+        "2026-12-16T04:26:59.838Z"
+      ],
+      "page_sha256": "c60517be2a61f70ba27dff27bf184d79e1b90bd851f1756b524d88222fcf94be",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.dk/casino/big-bass-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "RTP 94,6 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:02:58.447Z",
+        "2026-12-16T04:27:04.765Z"
+      ],
+      "page_sha256": "ea20516b03d2ffaf36bc64eea243b8a5de9b6426dab351deb5bba6870b8f512f",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.dk/casino/big-bass-splash/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 91,
+      "stated_as_printed": "RTP 91 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:03:08.388Z",
+        "2026-12-16T04:27:14.662Z"
+      ],
+      "page_sha256": "3e970de1523c42c2cd5c326d42d955a09996cfde2201bcf28cb60ec5f125bb2b",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.dk/casino/book-of-dead/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "chests-of-cai-shen",
+      "slot": "Chests of Cai Shen",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.47,
+      "stated_as_printed": "RTP 94,47 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:21:05.602Z",
+        "2026-12-16T04:32:20.729Z"
+      ],
+      "page_sha256": "913d3cd2962c5812e65b2b56c461f0e7b2e1eb63ed894645b047a9162d6182d7",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.dk/online-spillemaskiner/chests-of-cai-shen/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94,5 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:02:43.336Z",
+        "2026-12-16T04:26:48.341Z"
+      ],
+      "page_sha256": "450f576353cfd4872dab19891b81db0d23e7d1f663a0aab0bbad949a16618ef2",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.dk/casino/gates-of-olympus/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "razor-shark",
+      "slot": "Razor Shark",
+      "studio": "Push Gaming",
+      "stated_rtp": 95,
+      "stated_as_printed": "RTP 95 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:03:13.256Z",
+        "2026-12-16T04:27:19.570Z"
+      ],
+      "page_sha256": "23d284d695593a5a314f5bcefccf778aee6636ae208b8c6da236ff72e1d273d3",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.dk/casino/razor-shark/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94,5 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:03:03.473Z",
+        "2026-12-16T04:27:09.801Z"
+      ],
+      "page_sha256": "67d6ac84cec085b40fb6a58dd58434ae5524158774a3f29ef14ec7b26a03d7f0",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.dk/casino/sugar-rush/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.45,
+      "stated_as_printed": "RTP 95,45 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:02:48.581Z",
+        "2026-12-16T04:26:54.627Z"
+      ],
+      "page_sha256": "b33b3060ebf3d38686b052bbc125b5aec08dac0ae4fd987b0fd6498287e779c8",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.dk/casino/sweet-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "vault-raiders-doublemax",
+      "slot": "Vault Raiders DoubleMax™",
+      "studio": "Bulletproof",
+      "stated_rtp": 94,
+      "stated_as_printed": "RTP 94 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:21:00.487Z",
+        "2026-12-16T04:32:15.576Z"
+      ],
+      "page_sha256": "4a25f3e4bc35e24b30f53defeb4789fd6d969fb76ab981ae9ff4dbf239a3f1d5",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.dk/online-spillemaskiner/vault-raiders-doublemax/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "vikings-go-wild",
+      "slot": "Vikings Go Wild",
+      "studio": "Yggdrasil",
+      "stated_rtp": 96.3,
+      "stated_as_printed": "RTP 96,3 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:20:55.265Z",
+        "2026-12-16T04:32:10.310Z"
+      ],
+      "page_sha256": "2eba2ad0ff18da9a161c936bef0358b255766663d348bb3e4d48a96c2ac159ec",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.dk/online-spillemaskiner/vikings-go-wild/",
+      "archived_copy": null
+    }
+  ]
+}

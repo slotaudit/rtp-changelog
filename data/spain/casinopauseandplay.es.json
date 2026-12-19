@@ -1,0 +1,60 @@
+{
+  "casino": "Casino Pause&Play",
+  "domain": "casinopauseandplay.es",
+  "country": "spain",
+  "country_name": "Spain",
+  "regulator": "DGOJ",
+  "licence_holder": "GIGA GAME ONLINE, SA",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "En cuanto al RTP teórico de esta slot es del 96,71% y la volatilidad de esta slot es alta.",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:41:18.873Z",
+        "2026-12-19T12:02:59.194Z"
+      ],
+      "page_sha256": "84e906d0dc28481a96767efea921b9f4b5cdd0b3dbf1705ea5c1a32958c2155c",
+      "own_jackpot": null,
+      "casino_page": "https://www.casinopauseandplay.es/slots/big-bass-splash.html",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "Retorno del jugador 94,50%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:41:23.196Z",
+        "2026-12-19T12:03:03.635Z"
+      ],
+      "page_sha256": "a6dde00c9dd8de50570b3661026f2623574004da8a0bed5b5b78a952d229be00",
+      "own_jackpot": null,
+      "casino_page": "https://www.casinopauseandplay.es/slots/sugar-rush.html",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 94.55,
+      "stated_as_printed": "Retorno del jugador 94,55%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:41:27.517Z",
+        "2026-12-19T12:03:07.921Z"
+      ],
+      "page_sha256": "f2a8bc05e36badba8b907c647caf07d15fc8b123157ad7f5043a32bf7d993642",
+      "own_jackpot": null,
+      "casino_page": "https://www.casinopauseandplay.es/slots/wanted-dead-or-a-wild",
+      "archived_copy": null
+    }
+  ]
+}

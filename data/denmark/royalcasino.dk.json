@@ -1,0 +1,60 @@
+{
+  "casino": "Royal Casino",
+  "domain": "royalcasino.dk",
+  "country": "denmark",
+  "country_name": "Denmark",
+  "regulator": "Spillemyndigheden",
+  "licence_holder": "RoyalCasino.com Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "Med en tilbagebetalingsprocent (RTP) på 94,6% og en maksimal gevinst på 5.000 gange din indsats byder Big Bass Splash på en underholdende og potentielt meget givende casino online oplevelse for alle, der elsker online spilleautomater med spændende bonusfunktioner.",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:01:10.445Z",
+        "2026-12-16T04:26:18.459Z"
+      ],
+      "page_sha256": "2cede35d11aca923dc6ba4b12b9221921701ee7112369154d0cbbcdeb40ef5bb",
+      "own_jackpot": null,
+      "casino_page": "https://www.royalcasino.dk/mobilspil/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 94.25,
+      "stated_as_printed": "RTP på 94,25%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:01:20.741Z",
+        "2026-12-16T04:26:28.706Z"
+      ],
+      "page_sha256": "089cba67d00374cd4e2f437e39587a84eafec375f799f025aed723d3f11ec3b8",
+      "own_jackpot": null,
+      "casino_page": "https://www.royalcasino.dk/mobilspil/book-of-dead",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 94.55,
+      "stated_as_printed": "Spillets tilbagebetalingsprocent (RTP) er 94,55%, hvilket er en smule lavere end gennemsnittet for online spilleautomater.",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:01:25.808Z",
+        "2026-12-16T04:26:33.672Z"
+      ],
+      "page_sha256": "c8d8ef90c9e0dfa110b7f9587e3d414a39431ca540ebef60ff13dbaed84a7e03",
+      "own_jackpot": null,
+      "casino_page": "https://www.royalcasino.dk/mobilspil/wanted-dead-or-a-wild",
+      "archived_copy": null
+    }
+  ]
+}

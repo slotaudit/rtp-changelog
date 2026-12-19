@@ -1,0 +1,140 @@
+{
+  "casino": "TOTO Casino",
+  "domain": "casino.toto.nl",
+  "country": "netherlands",
+  "country_name": "Netherlands",
+  "regulator": "Kansspelautoriteit",
+  "licence_holder": "TOTO Online B.V., Nederlandse Loterij",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.02,
+      "stated_as_printed": "RTP 94.02",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:39:35.129Z",
+        "2026-12-19T13:00:08.828Z"
+      ],
+      "page_sha256": "37682778902186e3e2611735e97ed50cc5bb15c042afa0fef805e4a31df9abb9",
+      "own_jackpot": null,
+      "casino_page": "https://casino.toto.nl/casino/games/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "RTP 94.6",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:39:40.267Z",
+        "2026-12-19T13:00:13.061Z"
+      ],
+      "page_sha256": "fddd2404c26339b57b99b6ec3fc3b4a294c0f952b41a28b9784abb926c24f189",
+      "own_jackpot": null,
+      "casino_page": "https://casino.toto.nl/casino/games/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94.5",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:39:24.799Z",
+        "2026-12-19T12:59:58.618Z"
+      ],
+      "page_sha256": "74677ba813f27952625f0bce79cd9998ea5253526975bcfac48d9aeedb13da76",
+      "own_jackpot": null,
+      "casino_page": "https://casino.toto.nl/casino/games/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "razor-shark",
+      "slot": "Razor Shark",
+      "studio": "Push Gaming",
+      "stated_rtp": 94.06,
+      "stated_as_printed": "RTP 94.06",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:40:01.106Z",
+        "2026-12-19T13:00:25.773Z"
+      ],
+      "page_sha256": "e4fb4df136040f5ed2c0775cd0a09aaecf0dc51926c23f4ee22a01d9b0291205",
+      "own_jackpot": null,
+      "casino_page": "https://casino.toto.nl/casino/games/razor-shark",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "san-quentin-xways",
+      "slot": "San Quentin xWays®",
+      "studio": "Nolimit City",
+      "stated_rtp": 96.03,
+      "stated_as_printed": "RTP 96.03",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:40:06.228Z",
+        "2026-12-19T13:00:30.006Z"
+      ],
+      "page_sha256": "73a27b1e3b23cea41e813a11ec39763f78b5a3d1d2a90f4b839ee56e081564c5",
+      "own_jackpot": null,
+      "casino_page": "https://casino.toto.nl/casino/games/san-quentin",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94.5",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:39:45.531Z",
+        "2026-12-19T13:00:17.317Z"
+      ],
+      "page_sha256": "0c09635664396afa17c52926bc32ec7004df40bd2a89fea7c9cb53f17a640571",
+      "own_jackpot": null,
+      "casino_page": "https://casino.toto.nl/casino/games/sugar-rush",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.5,
+      "stated_as_printed": "RTP 95.5",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:39:29.996Z",
+        "2026-12-19T13:00:04.563Z"
+      ],
+      "page_sha256": "8bc1a74ba1afb088b4e31ab3eb54428da095776a2a461fefd3a21d5bc763d5e0",
+      "own_jackpot": null,
+      "casino_page": "https://casino.toto.nl/casino/games/sweet-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 94.55,
+      "stated_as_printed": "RTP 94.55",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T00:39:55.825Z",
+        "2026-12-19T13:00:21.545Z"
+      ],
+      "page_sha256": "468eb4d01a70c04f23639f9eb62808c1ac817eab6725eb1357996f5c1cc5174c",
+      "own_jackpot": null,
+      "casino_page": "https://casino.toto.nl/casino/games/wanted-dead-or-a-wild",
+      "archived_copy": null
+    }
+  ]
+}

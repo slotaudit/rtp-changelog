@@ -1,0 +1,28 @@
+{
+  "casino": "Swift Casino",
+  "domain": "swiftcasino.es",
+  "country": "spain",
+  "country_name": "Spain",
+  "regulator": "DGOJ",
+  "licence_holder": "SKILL ON NET, SA",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 96.21,
+      "stated_as_printed": "RTP 96.21%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:45:49.917Z",
+        "2026-12-19T12:03:21.060Z"
+      ],
+      "page_sha256": "a80ebedb2f356f8b3ebd6c7e07257bbe036b0784ee208686f4f70edb566556bc",
+      "own_jackpot": null,
+      "casino_page": "https://www.swiftcasino.es/games/book-of-dead/",
+      "archived_copy": null
+    }
+  ]
+}

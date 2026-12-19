@@ -1,0 +1,108 @@
+{
+  "casino": "PlayBetty",
+  "domain": "playbetty.co.uk",
+  "country": "united-kingdom",
+  "country_name": "United Kingdom",
+  "regulator": "Gambling Commission",
+  "licence_holder": "Betty Gaming (Malta) Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 92.05,
+      "stated_as_printed": "RTP 92.05",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:48:37.781Z",
+        "2026-12-16T05:26:20.478Z"
+      ],
+      "page_sha256": "a21a2219bf7b6f6116cf2f1b39ad7ac40266cd38f134ac27fab1328bd20e10d3",
+      "own_jackpot": null,
+      "casino_page": "https://playbetty.co.uk/games/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 92.05,
+      "stated_as_printed": "RTP 92.05",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:48:42.889Z",
+        "2026-12-16T05:26:25.817Z"
+      ],
+      "page_sha256": "06d947331301e499f14c21ec7ce8accb9659b5cb28a537ac9955ba2a334656d0",
+      "own_jackpot": null,
+      "casino_page": "https://playbetty.co.uk/games/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 92.1,
+      "stated_as_printed": "RTP 92.1",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:48:25.904Z",
+        "2026-12-16T05:26:09.488Z"
+      ],
+      "page_sha256": "3bc2dbafbb30819dc18f85f8b49b307a59e3fc4dba261d39a9f5b0faa2196c00",
+      "own_jackpot": null,
+      "casino_page": "https://playbetty.co.uk/games/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 92.03,
+      "stated_as_printed": "RTP 92.03",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:48:47.993Z",
+        "2026-12-16T05:26:30.901Z"
+      ],
+      "page_sha256": "b3e3790f2a8cab4342fe95d6b504cf762bc1fe43685efa5ea1810889d346030a",
+      "own_jackpot": null,
+      "casino_page": "https://playbetty.co.uk/games/sugar-rush",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 92.04,
+      "stated_as_printed": "RTP 92.04",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:48:32.837Z",
+        "2026-12-16T05:26:15.348Z"
+      ],
+      "page_sha256": "a0e2a97919635d8cf961e7171755c8bc284c0ed9afbc6c93f1dc83a353295691",
+      "own_jackpot": null,
+      "casino_page": "https://playbetty.co.uk/games/sweet-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 92.33,
+      "stated_as_printed": "RTP 92.33",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:48:53.068Z",
+        "2026-12-16T05:26:36.043Z"
+      ],
+      "page_sha256": "7c8160bba5e16af3e1e9687963777311ece2c58cb87180e9bdd67452707ad317",
+      "own_jackpot": null,
+      "casino_page": "https://playbetty.co.uk/games/wanted-dead-or-a-wild",
+      "archived_copy": null
+    }
+  ]
+}

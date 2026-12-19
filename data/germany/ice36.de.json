@@ -1,0 +1,172 @@
+{
+  "casino": "Ice36",
+  "domain": "ice36.de",
+  "country": "germany",
+  "country_name": "Germany",
+  "regulator": "GGL",
+  "licence_holder": "Skill On Net Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 87.01,
+      "stated_as_printed": "RTP 87,01 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:45:47.973Z",
+        "2026-12-16T03:55:52.663Z"
+      ],
+      "page_sha256": "dae4256ec1d801acd55f81d42bad1197e3be01dd2c33dcebba54c3749612536e",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.de/slots-jackpots/big-bass-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 87,
+      "stated_as_printed": "RTP 87 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:45:53.638Z",
+        "2026-12-16T03:55:58.427Z"
+      ],
+      "page_sha256": "d49f0884d57459156572f2ab334120d52469b8693770f21c0cc4195c907d1c13",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.de/slots-jackpots/big-bass-splash/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 84,
+      "stated_as_printed": "RTP 84 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:46:04.970Z",
+        "2026-12-16T03:56:09.932Z"
+      ],
+      "page_sha256": "3179278c92f4364c65fb965f0a0e176fa3ed090fbc1467b5ad9d6b87f27f274c",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.de/slots-jackpots/book-of-dead/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "eye-of-horus",
+      "slot": "Eye of Horus",
+      "studio": "Blueprint Gaming",
+      "stated_rtp": 88.26,
+      "stated_as_printed": "RTP 88,26 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:18:01.598Z",
+        "2026-12-16T04:51:02.737Z"
+      ],
+      "page_sha256": "ce889bfd6ef3ad33c1be01d5954730b264eb3f3fea6b9e09343e0adbf8af0aea",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.de/slots-jackpots/eye-of-horus/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "johnan-legendarian",
+      "slot": "Johnan Legendarian",
+      "studio": "Peter & Sons",
+      "stated_rtp": 86,
+      "stated_as_printed": "RTP 86 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:17:54.864Z",
+        "2026-12-16T04:50:56.714Z"
+      ],
+      "page_sha256": "73ea602f64de29d7a5df1608377704c0692517c712243d97d69fa7f394fe5a47",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.de/slots-jackpots/johnan-legendarian/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "lucky-pharaoh-wild",
+      "slot": "Lucky Pharaoh Wild",
+      "studio": "Merkur Gaming",
+      "stated_rtp": 88,
+      "stated_as_printed": "RTP 88 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:18:07.468Z",
+        "2026-12-16T04:51:08.471Z"
+      ],
+      "page_sha256": "6984e82dda88540cfb8a50470d85868fd411caac7582397d06f0affc5b9757e6",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.de/slots-jackpots/lucky-pharaoh-wild/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "razor-shark",
+      "slot": "Razor Shark",
+      "studio": "Push Gaming",
+      "stated_rtp": 88.42,
+      "stated_as_printed": "RTP 88,42 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:46:22.012Z",
+        "2026-12-16T03:56:26.882Z"
+      ],
+      "page_sha256": "d99d8b459f8fb90c5442b916b4ea54b0e1813224042d51c31df13a5aff87f34c",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.de/slots-jackpots/razor-shark/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "san-quentin-xways",
+      "slot": "San Quentin xWays®",
+      "studio": "Nolimit City",
+      "stated_rtp": 90.11,
+      "stated_as_printed": "RTP 90,11 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:46:16.339Z",
+        "2026-12-16T03:56:21.250Z"
+      ],
+      "page_sha256": "7bc37eb8ca07e5a2b7e666ab513e09fbadb663de40632463f925dbfa52234f90",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.de/slots-jackpots/san-quentin-xways/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 89.55,
+      "stated_as_printed": "RTP 89,55 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:45:42.183Z",
+        "2026-12-16T03:55:46.881Z"
+      ],
+      "page_sha256": "e47e4bfe9161f1db07915e172977747fafaed59f53a0679a1138e4c195754bd6",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.de/slots-jackpots/sweet-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 88.42,
+      "stated_as_printed": "RTP 88,42 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:46:10.655Z",
+        "2026-12-16T03:56:15.593Z"
+      ],
+      "page_sha256": "f7268048a83142af531772b777eaee4d5605ef16372d1e3d0815e394671d00e7",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.de/slots-jackpots/wanted-dead-or-a-wild/",
+      "archived_copy": null
+    }
+  ]
+}

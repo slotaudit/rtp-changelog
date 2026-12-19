@@ -1,0 +1,44 @@
+{
+  "casino": "Zeus Bingo",
+  "domain": "zeusbingo.com",
+  "country": "united-kingdom",
+  "country_name": "United Kingdom",
+  "regulator": "Gambling Commission",
+  "licence_holder": "Jumpman Gaming Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "RTP of 96.71%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:24:28.124Z",
+        "2026-12-16T05:09:41.143Z"
+      ],
+      "page_sha256": "e3891f7ce9031d8e6bef17cdb29f84c1bd3b1cb6d413be4ae1c2fed8e930e990",
+      "own_jackpot": null,
+      "casino_page": "https://www.zeusbingo.com/all-games/slots/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "RTP of 96.71%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:24:33.427Z",
+        "2026-12-16T05:09:46.679Z"
+      ],
+      "page_sha256": "51aff133652292b2f15de921c2c1e9ab6e261b1a4e83e10eaa45ff9c0b65b2f7",
+      "own_jackpot": null,
+      "casino_page": "https://www.zeusbingo.com/all-games/slots/big-bass-splash",
+      "archived_copy": null
+    }
+  ]
+}

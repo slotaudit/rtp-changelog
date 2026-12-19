@@ -1,0 +1,60 @@
+{
+  "casino": "Lord Ping",
+  "domain": "lordping.co.uk",
+  "country": "united-kingdom",
+  "country_name": "United Kingdom",
+  "regulator": "Gambling Commission",
+  "licence_holder": "Skill On Net Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 91,
+      "stated_as_printed": "91% Return to Player",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:25:02.261Z",
+        "2026-12-16T05:10:15.176Z"
+      ],
+      "page_sha256": "d6ec2fcb287e40d611709d40b0ff0d4513230b616c400677645787c74c6ea7d8",
+      "own_jackpot": null,
+      "casino_page": "https://www.lordping.co.uk/online-slots/book-of-dead/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "san-quentin-xways",
+      "slot": "San Quentin xWays®",
+      "studio": "Nolimit City",
+      "stated_rtp": 94.11,
+      "stated_as_printed": "94.11% Return to Player",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:25:11.521Z",
+        "2026-12-16T05:10:24.413Z"
+      ],
+      "page_sha256": "cfec8df735b9fb81b97edc190f3661cfccf5b69ec1f52c64a1e7503f2c1a2d29",
+      "own_jackpot": null,
+      "casino_page": "https://www.lordping.co.uk/online-slots/san-quentin-xways/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 92.33,
+      "stated_as_printed": "92.33% Return to Player",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:25:06.979Z",
+        "2026-12-16T05:10:19.891Z"
+      ],
+      "page_sha256": "7716baffa7586355fda23cacbe905841e36f5339cf0646dbb254e13928bcc4a8",
+      "own_jackpot": null,
+      "casino_page": "https://www.lordping.co.uk/online-slots/wanted-dead-or-a-wild/",
+      "archived_copy": null
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "casino": "Casino Royale",
+  "domain": "casinoroyale.ro",
+  "country": "romania",
+  "country_name": "Romania",
+  "regulator": "ONJN",
+  "licence_holder": "NETBET ENTERPRISES LTD",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "40-shining-crown-bell-link",
+      "slot": "40 Shining Crown Bell Link",
+      "studio": null,
+      "stated_rtp": 96.5,
+      "stated_as_printed": "RTP 96.50%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:26:40.063Z",
+        "2026-12-19T12:00:56.222Z"
+      ],
+      "page_sha256": "4838bafd63e55094625e8338595c47ea98e896105ab0d3daf04d1aa82f2db253",
+      "own_jackpot": null,
+      "casino_page": "https://casinoroyale.ro/game/40-shining-crown-bell-link",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "bigger-bass-bonanza",
+      "slot": "Bigger Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.62,
+      "stated_as_printed": "RTP 94.62%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:26:34.199Z",
+        "2026-12-19T12:00:50.494Z"
+      ],
+      "page_sha256": "a6a79184334e71d4d0b6bfbe6eefb6d02b83e94662eb32c2546d5dced6bf1f9e",
+      "own_jackpot": null,
+      "casino_page": "https://casinoroyale.ro/game/bigger-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "shining-crown",
+      "slot": "Shining Crown",
+      "studio": "Amusnet",
+      "stated_rtp": 96.37,
+      "stated_as_printed": "Shining Crown RTP 96,37%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:26:45.290Z",
+        "2026-12-19T12:01:01.651Z"
+      ],
+      "page_sha256": "c1527cc68ceddcc188e7da8a343dd0704a39316318c0d3ad3f175bf21fd8be2a",
+      "own_jackpot": null,
+      "casino_page": "https://casinoroyale.ro/game/shining-crown",
+      "archived_copy": null
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "casino": "Maxbet",
+  "domain": "maxbet.ro",
+  "country": "romania",
+  "country_name": "Romania",
+  "regulator": "ONJN",
+  "licence_holder": "MAXBET MALTA LIMITED",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.51,
+      "stated_as_printed": "RTP-ul de 96.51% și funcțiile speciale îl fac să fie unul dintre preferatele jucătorilor noștri.",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:28:39.721Z",
+        "2026-12-19T12:01:16.125Z"
+      ],
+      "page_sha256": "b64bfcca31f455a5a6b7a5ff67813d095d90d843d3ec7346ca40b4963a2a067a",
+      "own_jackpot": null,
+      "casino_page": "https://www.maxbet.ro/ro/jocuri-pacanele/sweet-bonanza-online",
+      "archived_copy": null
+    }
+  ]
+}

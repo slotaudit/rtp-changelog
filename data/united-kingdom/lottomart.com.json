@@ -1,0 +1,92 @@
+{
+  "casino": "Lottomart",
+  "domain": "lottomart.com",
+  "country": "united-kingdom",
+  "country_name": "United Kingdom",
+  "regulator": "Gambling Commission",
+  "licence_holder": "Maple International Ventures Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 92.05,
+      "stated_as_printed": "📊 % RTP (Return to Player): 92.05%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:35:16.096Z",
+        "2026-12-16T05:13:47.690Z"
+      ],
+      "page_sha256": "c0c20698524eecbd2b0fa754c8f465d82ed2fccc393b75455bcd9a2f7a4723bc",
+      "own_jackpot": null,
+      "casino_page": "https://lottomart.com/games/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 92.05,
+      "stated_as_printed": "📊 % RTP (Return to Player): 92.05%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:35:20.864Z",
+        "2026-12-16T05:13:52.345Z"
+      ],
+      "page_sha256": "3185bfd901252b72e70a6a155a6e7d34146ad518bb61451b0aae1730a0375f41",
+      "own_jackpot": null,
+      "casino_page": "https://lottomart.com/games/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 92.1,
+      "stated_as_printed": "📊 % RTP (Return to Player): 92.10%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:35:11.171Z",
+        "2026-12-16T05:13:42.762Z"
+      ],
+      "page_sha256": "91e7195426a61d935332b93f7e8600e36cf0e0bd191bafff10683ac6931dde9b",
+      "own_jackpot": null,
+      "casino_page": "https://lottomart.com/games/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "san-quentin-xways",
+      "slot": "San Quentin xWays®",
+      "studio": "Nolimit City",
+      "stated_rtp": 94.11,
+      "stated_as_printed": "RTP (Return to Player): 94.11% Min / Max Bet: £0.20 / £1.60 Hit Rate: 1 in 3.0",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:35:31.969Z",
+        "2026-12-16T05:14:01.772Z"
+      ],
+      "page_sha256": "4167237116c3c05ce1607bdb177a4d1d984074f29f9a7bc5d150150fc4ac0eca",
+      "own_jackpot": null,
+      "casino_page": "https://lottomart.com/games/san-quentin",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 92.33,
+      "stated_as_printed": "RTP (Return to Player): 92.33% Min / Max Bet: £0.20 / £5.00 Hit Rate: 1 in 5.2",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:35:25.605Z",
+        "2026-12-16T05:13:57.034Z"
+      ],
+      "page_sha256": "e3055ad0b49938d57cc0b73e0ce0af7e42afc54d246213c3089b6363e3edb1bf",
+      "own_jackpot": null,
+      "casino_page": "https://lottomart.com/games/wanted-dead-or-a-wild",
+      "archived_copy": null
+    }
+  ]
+}

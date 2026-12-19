@@ -1,0 +1,28 @@
+{
+  "casino": "Spilleautomaten.dk",
+  "domain": "spilleautomaten.dk",
+  "country": "denmark",
+  "country_name": "Denmark",
+  "regulator": "Spillemyndigheden",
+  "licence_holder": "Winteq ApS",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "Udbetalingsprocent (RTP) 94,50%",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:24:03.383Z",
+        "2026-12-16T04:33:29.963Z"
+      ],
+      "page_sha256": "f58d359f9bc045d844b8853ea05dca672c60e95aded74b2cd41cb8149836e4fe",
+      "own_jackpot": null,
+      "casino_page": "https://www.spilleautomaten.dk/online-casino-spil/pragmatic-play-gates-of-olympus",
+      "archived_copy": null
+    }
+  ]
+}

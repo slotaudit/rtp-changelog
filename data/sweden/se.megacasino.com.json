@@ -1,0 +1,28 @@
+{
+  "casino": "Mega Casino",
+  "domain": "se.megacasino.com",
+  "country": "sweden",
+  "country_name": "Sweden",
+  "regulator": "Spelinspektionen",
+  "licence_holder": "Skill On Net Ltd",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 91,
+      "stated_as_printed": "RTP 91 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T03:02:14.139Z",
+        "2026-12-16T04:03:28.486Z"
+      ],
+      "page_sha256": "ab30c4637f9524773bbc9fbfe3105a84347d57733933f428f0e5b5eff6a9db9b",
+      "own_jackpot": null,
+      "casino_page": "https://se.megacasino.com/online-slots/book-of-dead/",
+      "archived_copy": null
+    }
+  ]
+}

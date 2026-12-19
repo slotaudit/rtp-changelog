@@ -1,0 +1,108 @@
+{
+  "casino": "JackpotPiraten",
+  "domain": "jackpotpiraten.de",
+  "country": "germany",
+  "country_name": "Germany",
+  "regulator": "GGL",
+  "licence_holder": "DGGS Deutsche Gesellschaft für Glücksspiel mbH",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 91.25,
+      "stated_as_printed": "RTP 91.25 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:47:26.060Z",
+        "2026-12-16T03:57:30.464Z"
+      ],
+      "page_sha256": "43ef58e6899319ebfcafb0a02bd01aa89420e181713ed3ce7f4fbe5080acf0b4",
+      "own_jackpot": null,
+      "casino_page": "https://www.jackpotpiraten.de/slots/book-of-dead",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "candy-treasures",
+      "slot": "Candy Treasures",
+      "studio": null,
+      "stated_rtp": 86.36,
+      "stated_as_printed": "RTP 86.36 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T04:56:12.358Z",
+        "2026-12-16T05:59:26.123Z"
+      ],
+      "page_sha256": "31a748e42a40c2b3e2c6a2856ba52932a96bc4ec8b245ac6954625ab42666559",
+      "own_jackpot": null,
+      "casino_page": "https://www.jackpotpiraten.de/slots/candy-treasures",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "down-the-chimney",
+      "slot": "Down the Chimney",
+      "studio": null,
+      "stated_rtp": 88.05,
+      "stated_as_printed": "RTP 88.05 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T04:56:19.422Z",
+        "2026-12-16T05:59:33.134Z"
+      ],
+      "page_sha256": "3cef26eaf35b954fdbc95276bc0b57b01b3f901886fb8697ec58f8680dbc4c32",
+      "own_jackpot": null,
+      "casino_page": "https://www.jackpotpiraten.de/slots/down-the-chimney",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 92.1,
+      "stated_as_printed": "RTP 92.1 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:47:00.055Z",
+        "2026-12-16T03:57:04.485Z"
+      ],
+      "page_sha256": "e277384340086b53edd7712ddefb2a4943120d1164f7e939c2c5c7d6e066ad16",
+      "own_jackpot": null,
+      "casino_page": "https://www.jackpotpiraten.de/slots/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sizzling-hot-deluxe",
+      "slot": "Sizzling Hot deluxe",
+      "studio": "Greentube",
+      "stated_rtp": 90.02,
+      "stated_as_printed": "RTP 90.02 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T04:56:25.054Z",
+        "2026-12-16T05:59:38.767Z"
+      ],
+      "page_sha256": "45cc7d53cdf027e4e8385eae86c9b3f0f2c98ce6b371c74c05ad4427ee0df4bc",
+      "own_jackpot": null,
+      "casino_page": "https://www.jackpotpiraten.de/slots/sizzling-hot-deluxe",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 89.62,
+      "stated_as_printed": "RTP 89.62 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:47:07.384Z",
+        "2026-12-16T03:57:11.784Z"
+      ],
+      "page_sha256": "333dbe69de581d573cc61e7a9d4555516a707a83532c628dc6b67c2764d7a561",
+      "own_jackpot": null,
+      "casino_page": "https://www.jackpotpiraten.de/slots/sweet-bonanza",
+      "archived_copy": null
+    }
+  ]
+}

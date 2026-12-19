@@ -1,0 +1,140 @@
+{
+  "casino": "Stake",
+  "domain": "stake.dk",
+  "country": "denmark",
+  "country_name": "Denmark",
+  "regulator": "Spillemyndigheden",
+  "licence_holder": "Stake Denmark A/S",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.7,
+      "stated_as_printed": "RTP: 96,70%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:31:01.826Z",
+        "2026-12-19T04:35:57.636Z"
+      ],
+      "page_sha256": "9814643315d33ab918a5b2a39562e33edc7431a55694df12b338d7e9fe35791b",
+      "own_jackpot": null,
+      "casino_page": "https://stake.dk/casino/games/pragmatic-play-big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.7,
+      "stated_as_printed": "RTP: 96,70%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:31:06.233Z",
+        "2026-12-19T04:36:01.913Z"
+      ],
+      "page_sha256": "dc5d2f12f42ec563327e32ac5d1cd49a8540102eb15f1d1953a65f1e06857013",
+      "own_jackpot": null,
+      "casino_page": "https://stake.dk/casino/games/pragmatic-play-big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 96.21,
+      "stated_as_printed": "RTP 96.21%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:31:15.067Z",
+        "2026-12-19T04:36:10.513Z"
+      ],
+      "page_sha256": "8642ac01a1e42061aaa624938e331cacb7f5457d23cb96bd6e761f0c9cec367f",
+      "own_jackpot": null,
+      "casino_page": "https://stake.dk/casino/games/playngo-book-of-dead",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "RTP: 96,50%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:30:51.650Z",
+        "2026-12-19T04:35:47.592Z"
+      ],
+      "page_sha256": "cc7f9f530dda826517573d632c815d728769b403d28d65f70daf497966e97b16",
+      "own_jackpot": null,
+      "casino_page": "https://stake.dk/casino/games/pragmatic-play-gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "san-quentin-xways",
+      "slot": "San Quentin xWays®",
+      "studio": "Nolimit City",
+      "stated_rtp": 96.03,
+      "stated_as_printed": "RTP: 96,03%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:31:23.797Z",
+        "2026-12-19T04:36:19.115Z"
+      ],
+      "page_sha256": "46d499c81e273f4258aa1a89e3a7a11d7cf33b2eab051ba2873dd85a2ea110b5",
+      "own_jackpot": null,
+      "casino_page": "https://stake.dk/casino/games/nlc-san-quentin-xways",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "RTP: 96,50%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:31:10.666Z",
+        "2026-12-19T04:36:06.213Z"
+      ],
+      "page_sha256": "d741611700504cf3faa0d18747871b3d413cdfbd00be64f49d9fc2788305ffd0",
+      "own_jackpot": null,
+      "casino_page": "https://stake.dk/casino/games/pragmatic-play-sugar-rush",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "RTP 96.5%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:30:57.379Z",
+        "2026-12-19T04:35:53.148Z"
+      ],
+      "page_sha256": "3383180477819232a9b58c307894387b77bd576e646ce4ee4895437993b440aa",
+      "own_jackpot": null,
+      "casino_page": "https://stake.dk/casino/games/pragmatic-play-sweet-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 96.38,
+      "stated_as_printed": "RTP: 96,38%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T03:31:19.436Z",
+        "2026-12-19T04:36:14.799Z"
+      ],
+      "page_sha256": "9ea2a6eb5b265deecab4bca28838068439d21154bc480eb7d5ba20dd0f3fa5cc",
+      "own_jackpot": null,
+      "casino_page": "https://stake.dk/casino/games/hacksaw-wanted-dead-or-a-wild",
+      "archived_copy": null
+    }
+  ]
+}

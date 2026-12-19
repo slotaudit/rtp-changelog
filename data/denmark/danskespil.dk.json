@@ -1,0 +1,156 @@
+{
+  "casino": "Danske Spil",
+  "domain": "danskespil.dk",
+  "country": "denmark",
+  "country_name": "Denmark",
+  "regulator": "Spillemyndigheden",
+  "licence_holder": "Danske Licens Spil A/S",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.02,
+      "stated_as_printed": "Tilbagebetaling 94,02 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:59:19.137Z",
+        "2026-12-16T04:22:24.237Z"
+      ],
+      "page_sha256": "09b50cb40c5dbfc493f31ff74450b176d9fd51cf3a14aa729a66028a5525af6f",
+      "own_jackpot": null,
+      "casino_page": "https://danskespil.dk/casino/spil/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "Tilbagebetaling 94,60 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:59:25.043Z",
+        "2026-12-16T04:22:30.022Z"
+      ],
+      "page_sha256": "f6914b15e4771ae620c5fd402c01148b7ad6fa28352d383a05b5a5fd7f6963eb",
+      "own_jackpot": null,
+      "casino_page": "https://danskespil.dk/casino/spil/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 94.25,
+      "stated_as_printed": "Tilbagebetaling 94,25 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:59:36.352Z",
+        "2026-12-16T04:22:41.318Z"
+      ],
+      "page_sha256": "3a0dddcde29a2d815048d04cd78e1df16180c6d5460204a8cdb5b736db9c50db",
+      "own_jackpot": null,
+      "casino_page": "https://danskespil.dk/casino/spil/book-of-dead",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "Tilbagebetaling 94,50 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:59:06.596Z",
+        "2026-12-16T04:22:12.018Z"
+      ],
+      "page_sha256": "34e9982b92ac115850a29bf5de34b229c5e4c7b7fbd8966af0129097bbfc863c",
+      "own_jackpot": null,
+      "casino_page": "https://danskespil.dk/casino/spil/gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "razor-shark",
+      "slot": "Razor Shark",
+      "studio": "Push Gaming",
+      "stated_rtp": 94.06,
+      "stated_as_printed": "Tilbagebetaling 94,06 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:59:53.180Z",
+        "2026-12-16T04:22:57.873Z"
+      ],
+      "page_sha256": "79c28420e13bc279a0f2a244a82c3a22990a222a4a673998ee9b26f8227b79c0",
+      "own_jackpot": null,
+      "casino_page": "https://danskespil.dk/casino/spil/razor-shark",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "san-quentin-xways",
+      "slot": "San Quentin xWays®",
+      "studio": "Nolimit City",
+      "stated_rtp": 94.11,
+      "stated_as_printed": "Tilbagebetaling 94,11 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:59:47.566Z",
+        "2026-12-16T04:22:52.353Z"
+      ],
+      "page_sha256": "c5923e8a1e29ecba8a3e9f135fc855bfca9e3fbd18b6a5aafd8cb2b38ae32e05",
+      "own_jackpot": null,
+      "casino_page": "https://danskespil.dk/casino/spil/san-quentin-xways",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "Tilbagebetaling 94,50 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:59:30.654Z",
+        "2026-12-16T04:22:35.547Z"
+      ],
+      "page_sha256": "0fdcb18bc4871adefce4c55e548699af00099dce68fd3e25c9edbd3e873c6cb5",
+      "own_jackpot": null,
+      "casino_page": "https://danskespil.dk/casino/spil/sugar-rush",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.45,
+      "stated_as_printed": "Tilbagebetaling 95,45 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:59:13.320Z",
+        "2026-12-16T04:22:18.530Z"
+      ],
+      "page_sha256": "e839db15cbacb114896c8af4eabd27b4e65131c34c5da18bdf980997a391bc6f",
+      "own_jackpot": null,
+      "casino_page": "https://danskespil.dk/casino/spil/sweet-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 94.55,
+      "stated_as_printed": "Tilbagebetaling 94,55 %",
+      "read_on": "2026-12-16",
+      "read_times": [
+        "2026-12-16T02:59:41.937Z",
+        "2026-12-16T04:22:46.853Z"
+      ],
+      "page_sha256": "b5f9ccc0c516e5badd183733dd28e7b2a766368270d691be2cde9d9b63f2633d",
+      "own_jackpot": null,
+      "casino_page": "https://danskespil.dk/casino/spil/wanted-dead-or-a-wild",
+      "archived_copy": null
+    }
+  ]
+}
