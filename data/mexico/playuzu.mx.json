@@ -1,0 +1,92 @@
+{
+  "casino": "PlayUZU",
+  "domain": "playuzu.mx",
+  "country": "mexico",
+  "country_name": "Mexico",
+  "regulator": "SEGOB (Dirección General de Juegos y Sorteos)",
+  "licence_holder": "Producciones Móviles, S.A. de C.V.",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.02,
+      "stated_as_printed": "RTP: 94.02%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:53:07.021Z",
+        "2026-12-19T13:58:55.724Z"
+      ],
+      "page_sha256": "fb95ecebc7205ea1644ca48661806ceb4ed5e21059a6e88c1a194d78503685ff",
+      "own_jackpot": null,
+      "casino_page": "https://www.playuzu.mx/slots/big-bass-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "RTP: 94.60%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:53:11.337Z",
+        "2026-12-19T13:58:59.979Z"
+      ],
+      "page_sha256": "00335ef808476e8eec1c7a6ba839c75330e05b9649c119d39b7282449436d40e",
+      "own_jackpot": null,
+      "casino_page": "https://www.playuzu.mx/slots/big-bass-splash/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "razor-shark",
+      "slot": "Razor Shark",
+      "studio": "Push Gaming",
+      "stated_rtp": 95,
+      "stated_as_printed": "RTP: 95.00%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:53:20.051Z",
+        "2026-12-19T13:59:08.590Z"
+      ],
+      "page_sha256": "91c6864fbbafc54310545eaa06243eaed90f4695325bc028c8d17e3c312e946d",
+      "own_jackpot": null,
+      "casino_page": "https://www.playuzu.mx/slots/razor-shark/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP: 94.50%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:53:15.749Z",
+        "2026-12-19T13:59:04.240Z"
+      ],
+      "page_sha256": "b6ef724c21fee0ddfa0371d68da6995d65092de42f8fc3e0d003be7d9c548d43",
+      "own_jackpot": null,
+      "casino_page": "https://www.playuzu.mx/slots/sugar-rush/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.45,
+      "stated_as_printed": "RTP: 95.45%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:53:02.699Z",
+        "2026-12-19T13:58:51.461Z"
+      ],
+      "page_sha256": "4354e93de54da56cc9ac2b74684ee6d09ecbddf7537b2002e723c0ac645b9e7c",
+      "own_jackpot": null,
+      "casino_page": "https://www.playuzu.mx/slots/sweet-bonanza/",
+      "archived_copy": null
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "casino": "PlayUZU",
+  "domain": "playuzu.bet.ar",
+  "country": "buenos-aires-city",
+  "country_name": "Buenos Aires City",
+  "regulator": "LOTBA",
+  "licence_holder": "PLAY UZU",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.02,
+      "stated_as_printed": "RTP: 94.02%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:36:25.091Z",
+        "2026-12-19T13:38:46.490Z"
+      ],
+      "page_sha256": "91dbb6c588ec8e2110ce896554e8d3fa69a4b74e9262f86a866be0ad643c139c",
+      "own_jackpot": null,
+      "casino_page": "https://www.playuzu.bet.ar/slots/big-bass-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "RTP: 94.60%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:36:29.423Z",
+        "2026-12-19T13:38:50.824Z"
+      ],
+      "page_sha256": "4461cef6cef6460852f3b8cf2fa5b656fd9b42289852a6546495966d469aa02c",
+      "own_jackpot": null,
+      "casino_page": "https://www.playuzu.bet.ar/slots/big-bass-splash/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP: 94.50%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:36:16.073Z",
+        "2026-12-19T13:38:36.723Z"
+      ],
+      "page_sha256": "eb0602f3ae96a1c842b60a9406c4d1c56c5b3abfc9785116b681c50e4439a9eb",
+      "own_jackpot": null,
+      "casino_page": "https://www.playuzu.bet.ar/slots/gates-of-olympus/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP: 94.50%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:36:33.812Z",
+        "2026-12-19T13:38:55.145Z"
+      ],
+      "page_sha256": "40b936a1c2e9dde75d5f4c9bad774137f50d8d5d6b74326b277cc9ff88db7953",
+      "own_jackpot": null,
+      "casino_page": "https://www.playuzu.bet.ar/slots/sugar-rush/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.45,
+      "stated_as_printed": "RTP: 95.45%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:36:20.739Z",
+        "2026-12-19T13:38:42.158Z"
+      ],
+      "page_sha256": "a767bf69364b9e3e93b6d8ca523284e29778d952ca39b91763c3851b7ac4a263",
+      "own_jackpot": null,
+      "casino_page": "https://www.playuzu.bet.ar/slots/sweet-bonanza/",
+      "archived_copy": null
+    }
+  ]
+}

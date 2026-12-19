@@ -1,0 +1,124 @@
+{
+  "casino": "Stake",
+  "domain": "stake.com.co",
+  "country": "colombia",
+  "country_name": "Colombia",
+  "regulator": "Coljuegos",
+  "licence_holder": "Stake Colombia S.A.S",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "RTP: 96.71%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:24:29.725Z",
+        "2026-12-19T13:26:15.611Z"
+      ],
+      "page_sha256": "3e61b626952d36e7dc735134a20b5f96e791e2dc2b3ab4175a7e368220f7891e",
+      "own_jackpot": null,
+      "casino_page": "https://stake.com.co/casino/games/pragmatic-play-big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "RTP: 96.71%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:24:34.457Z",
+        "2026-12-19T13:26:20.358Z"
+      ],
+      "page_sha256": "71e800fb480220be0fff84aa635f1a36d7fde1a43873fb969e3943c6be49c77f",
+      "own_jackpot": null,
+      "casino_page": "https://stake.com.co/casino/games/pragmatic-play-big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "RTP: 96.50%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:24:20.135Z",
+        "2026-12-19T13:26:05.392Z"
+      ],
+      "page_sha256": "2e450522452fb530bfd478b46a670885a42bb0390c880eaec72f43be64bfad0b",
+      "own_jackpot": null,
+      "casino_page": "https://stake.com.co/casino/games/pragmatic-play-gates-of-olympus",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "san-quentin-xways",
+      "slot": "San Quentin xWays®",
+      "studio": "Nolimit City",
+      "stated_rtp": 96,
+      "stated_as_printed": "RTP: 96.00%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:24:48.472Z",
+        "2026-12-19T13:26:34.860Z"
+      ],
+      "page_sha256": "90790d7535c1a4345afb194df37b7e354e34d48bdff6c771b66b98fd9e487337",
+      "own_jackpot": null,
+      "casino_page": "https://stake.com.co/casino/games/nolimit-san-quentin",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "RTP: 96.50%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:24:39.140Z",
+        "2026-12-19T13:26:25.324Z"
+      ],
+      "page_sha256": "fb5a69b0e00a3544026881a3bde4a59824f6e6169cd29d69c32f07b6396e11e2",
+      "own_jackpot": null,
+      "casino_page": "https://stake.com.co/casino/games/pragmatic-play-sugar-rush",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.49,
+      "stated_as_printed": "RTP: 96.49%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:24:25.107Z",
+        "2026-12-19T13:26:10.913Z"
+      ],
+      "page_sha256": "813dbe74a2a3326b425fe0da3bebee654baeea41ab874d2cb92567a4138dce4c",
+      "own_jackpot": null,
+      "casino_page": "https://stake.com.co/casino/games/pragmatic-play-sweet-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 96.38,
+      "stated_as_printed": "RTP: 96.38%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:24:43.794Z",
+        "2026-12-19T13:26:30.143Z"
+      ],
+      "page_sha256": "c84b7ff55519cb9772e5062cb44a736d4af6ca1ceb9ce1bd48a9b79791c9a87a",
+      "own_jackpot": null,
+      "casino_page": "https://stake.com.co/casino/games/hacksaw-wanted-dead-or-a-wild",
+      "archived_copy": null
+    }
+  ]
+}

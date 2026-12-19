@@ -1,0 +1,76 @@
+{
+  "casino": "PlayUZU",
+  "domain": "playuzu.pe",
+  "country": "peru",
+  "country_name": "Peru",
+  "regulator": "MINCETUR",
+  "licence_holder": "Skill On Net Sociedad Anonima Cerrada",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.02,
+      "stated_as_printed": "RTP: 94.02%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:32:58.047Z",
+        "2026-12-19T13:41:47.320Z"
+      ],
+      "page_sha256": "ec4b805b6637d7f42a5939928ad472731862adc4babd8a7929934d03677614fc",
+      "own_jackpot": null,
+      "casino_page": "https://www.playuzu.pe/slots/big-bass-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "RTP: 94.60%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:33:02.364Z",
+        "2026-12-19T13:41:51.599Z"
+      ],
+      "page_sha256": "221f50f07087f8878258ac7406367a262849a6cbf03d106c0073176949d21d62",
+      "own_jackpot": null,
+      "casino_page": "https://www.playuzu.pe/slots/big-bass-splash/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP: 94.50%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:33:06.696Z",
+        "2026-12-19T13:41:55.883Z"
+      ],
+      "page_sha256": "e013a83762a6559f547df357ea9d174d0af01c21eba706652b23bc23d82592e5",
+      "own_jackpot": null,
+      "casino_page": "https://www.playuzu.pe/slots/sugar-rush/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.45,
+      "stated_as_printed": "RTP: 95.45%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:32:53.307Z",
+        "2026-12-19T13:41:41.925Z"
+      ],
+      "page_sha256": "8239040fb530e03c3906fa42190c0050d0bc6e1b246d5009f467c82c0531505d",
+      "own_jackpot": null,
+      "casino_page": "https://www.playuzu.pe/slots/sweet-bonanza/",
+      "archived_copy": null
+    }
+  ]
+}

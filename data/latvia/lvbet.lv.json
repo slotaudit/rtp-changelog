@@ -1,0 +1,28 @@
+{
+  "casino": "LVBet",
+  "domain": "lvbet.lv",
+  "country": "latvia",
+  "country_name": "Latvia",
+  "regulator": "State Revenue Service",
+  "licence_holder": "SIA \"LVBet\"",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 96.21,
+      "stated_as_printed": "RTP (Return to Player) 96,21%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:39:45.803Z",
+        "2026-12-19T13:42:33.783Z"
+      ],
+      "page_sha256": "436308f7f3ddc8cd128cfaf1047291cc1c111957524a42e7943216de0b19650b",
+      "own_jackpot": null,
+      "casino_page": "https://lvbet.lv/casino/lv/game/book-of-dead/",
+      "archived_copy": null
+    }
+  ]
+}

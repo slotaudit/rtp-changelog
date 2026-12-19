@@ -1,0 +1,28 @@
+{
+  "casino": "7bet",
+  "domain": "7bet.lv",
+  "country": "latvia",
+  "country_name": "Latvia",
+  "regulator": "State Revenue Service",
+  "licence_holder": "SIA \"More Entertainment\"",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 94.25,
+      "stated_as_printed": "RTP: 94.25%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:41:31.333Z",
+        "2026-12-19T13:42:39.005Z"
+      ],
+      "page_sha256": "6a436d27b8ea07ee6c55bfe29a03fc836e1be03898cea71845c57aae01483a71",
+      "own_jackpot": null,
+      "casino_page": "https://7bet.lv/spele/playn-go/book-of-dead",
+      "archived_copy": null
+    }
+  ]
+}

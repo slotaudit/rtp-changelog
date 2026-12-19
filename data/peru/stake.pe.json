@@ -1,0 +1,76 @@
+{
+  "casino": "Stake",
+  "domain": "stake.pe",
+  "country": "peru",
+  "country_name": "Peru",
+  "regulator": "MINCETUR",
+  "licence_holder": "STAKE PERÚ S.A.C.",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "RTP: 96.71%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:33:49.122Z",
+        "2026-12-19T13:42:11.071Z"
+      ],
+      "page_sha256": "e63615471e0ad1361e5b957916396d3a87ef9d40b4334257171b7a7db9a8d300",
+      "own_jackpot": null,
+      "casino_page": "https://stake.pe/casino/games/pragmatic-play-big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "RTP: 96.71%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:33:53.752Z",
+        "2026-12-19T13:42:15.937Z"
+      ],
+      "page_sha256": "af6ac43b3704a460ccc454c7d26b7b3b09c91e940534a79a4b0cbd010a13b205",
+      "own_jackpot": null,
+      "casino_page": "https://stake.pe/casino/games/pragmatic-play-big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "RTP: 96.50%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:33:58.468Z",
+        "2026-12-19T13:42:21.003Z"
+      ],
+      "page_sha256": "1c52e3389e82b217ccff9544ecba7870ea182a860a3df742032436ab1768c766",
+      "own_jackpot": null,
+      "casino_page": "https://stake.pe/casino/games/pragmatic-play-sugar-rush",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 96.38,
+      "stated_as_printed": "RTP: 96.38%",
+      "read_on": "2026-12-19",
+      "read_times": [
+        "2026-12-19T12:34:03.207Z",
+        "2026-12-19T13:42:25.672Z"
+      ],
+      "page_sha256": "eb536df81c1984aecad646bf95c3972734442bf915fb571e524c734f6fba6f43",
+      "own_jackpot": null,
+      "casino_page": "https://stake.pe/casino/games/hacksaw-wanted-dead-or-a-wild",
+      "archived_copy": null
+    }
+  ]
+}
