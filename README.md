@@ -1,6 +1,6 @@
 # rtp-changelog
 
-The dated record of the RTP that licensed online casinos state on their own public game pages, as read by SlotAudit. One file per country and casino. Each new reading is one commit, and its diff shows exactly which stated figure changed.
+The dated record of the RTP that licensed online casinos state on their own public game pages, as read by SlotAudit (https://slotaudit.com/casinos). One file per country and casino. Each new reading is one commit, and its diff shows exactly which stated figure changed.
 
 **Stated by the casino, not measured.** Every figure here is what a casino printed on a public game page, read by SlotAudit without an account, at least twice, with the date it was read. It is not a measurement of what a game pays.
 
@@ -77,6 +77,19 @@ Files are written in a fixed order with fixed formatting, so a file changes only
 
 After each publication of casino figures on slotaudit.com, a script in SlotAudit's own repository rewrites every file here from the published figures and makes one commit. Nothing is edited by hand. Corrections: https://slotaudit.com/corrections
 
+## Related
+
+- [slotaudit-data](https://github.com/slotaudit/slotaudit-data): every counted round of every study and the casino table (CC BY 4.0)
+- [slotaudit-mcp](https://github.com/slotaudit/slotaudit-mcp): a read-only MCP server over the same data
+- [slotauditr](https://github.com/slotaudit/slotauditr): an R package to load the rounds and replay them as sessions
+- [open-rtp-spec](https://github.com/slotaudit/open-rtp-spec): a draft format in which a casino could publish the RTP version it runs
+
+All of them come from https://slotaudit.com, organisation https://github.com/slotaudit.
+
 ## Licence
 
 CC BY 4.0 (`LICENSE`). Credit "SlotAudit, https://slotaudit.com/casinos" and say the figures are stated by the casinos, not measured.
+
+## How to cite
+
+SlotAudit, *rtp-changelog: the RTP licensed online casinos state*, https://github.com/slotaudit/rtp-changelog, with the date or commit you used. For one figure, link the casino's page on https://slotaudit.com/casinos and say the figure is stated by the casino, not measured. `CITATION.cff` has the details.

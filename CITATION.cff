@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this record, please cite it as below and link the casino page on slotaudit.com you used. The figures are stated by the casinos, not measured."
+type: dataset
+title: "rtp-changelog: the RTP licensed online casinos state on their own game pages, dated"
+authors:
+  - family-names: Karajanov
+    given-names: Matze
+    affiliation: SlotAudit
+    website: https://slotaudit.com
+license: CC-BY-4.0
+url: "https://slotaudit.com/casinos/monitor"
+repository: "https://github.com/slotaudit/rtp-changelog"
+abstract: "The dated record of the RTP that licensed online casinos state on their own public game pages, as read by SlotAudit without an account, at least twice, with the date. One JSON file per country and casino; each new reading is one commit whose diff shows which stated figure changed. Stated by the casino, not measured. Source: https://slotaudit.com/casinos"
+keywords:
+  - "return to player"
+  - "RTP"
+  - "online casinos"
+  - "slot machines"
+  - "gambling research"
+  - "open data"
