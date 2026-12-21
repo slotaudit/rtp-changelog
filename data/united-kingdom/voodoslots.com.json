@@ -1,0 +1,28 @@
+{
+  "casino": "Voodo Slots",
+  "domain": "voodoslots.com",
+  "country": "united-kingdom",
+  "country_name": "United Kingdom",
+  "regulator": "Gambling Commission",
+  "licence_holder": "BXO Holdings Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "reel-king-megaways",
+      "slot": "Reel King Megaways",
+      "studio": "Inspired Entertainment",
+      "stated_rtp": 96.23,
+      "stated_as_printed": "RTP 96.23%",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T03:05:36.134Z",
+        "2026-12-21T04:10:26.727Z"
+      ],
+      "page_sha256": "63579539d99f4ba8d677049c4b6bf732f605cd04d9d139267daf0b519ac1120b",
+      "own_jackpot": null,
+      "casino_page": "https://www.voodoslots.com/game/reel-king-megaways/",
+      "archived_copy": null
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "casino": "Thunderkick",
+  "domain": "thunderkick.com",
+  "country": "united-kingdom",
+  "country_name": "United Kingdom",
+  "regulator": "Gambling Commission",
+  "licence_holder": "Thunderkick Malta Limited",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "chicken-arena",
+      "slot": "Chicken Arena",
+      "studio": "Thunderkick",
+      "stated_rtp": 94.21,
+      "stated_as_printed": "RTP 94.21",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T03:05:11.415Z",
+        "2026-12-21T04:10:05.925Z"
+      ],
+      "page_sha256": "a1259082777b65b1a3b9cef225e09e5808e4ee425ac49683b9fd91a23ecd9898",
+      "own_jackpot": null,
+      "casino_page": "https://www.thunderkick.com/games/chicken-arena/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "crush-the-crown",
+      "slot": "Crush The Crown",
+      "studio": null,
+      "stated_rtp": 94.2,
+      "stated_as_printed": "RTP 94.20",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T03:05:18.049Z",
+        "2026-12-21T04:10:12.575Z"
+      ],
+      "page_sha256": "64f5de3dc4df51e6bfe79e7ff9ac4034a2653ae6a684498fd5e2b3d23f7c949a",
+      "own_jackpot": null,
+      "casino_page": "https://www.thunderkick.com/games/crush-the-crown/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "dirty-deeds",
+      "slot": "Dirty Deeds",
+      "studio": "Thunderkick",
+      "stated_rtp": 94.23,
+      "stated_as_printed": "RTP 94.23",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T03:05:22.449Z",
+        "2026-12-21T04:10:17.094Z"
+      ],
+      "page_sha256": "4e3aa5791ff616f88545d7f930a2f0b861d527c697a94eaebbd6cd0d3f202817",
+      "own_jackpot": null,
+      "casino_page": "https://www.thunderkick.com/games/dirty-deeds/",
+      "archived_copy": null
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "casino": "ICE36",
+  "domain": "ice36.es",
+  "country": "spain",
+  "country_name": "Spain",
+  "regulator": "DGOJ",
+  "licence_holder": "SKILL ON NET, SA",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.02,
+      "stated_as_printed": "RTP 94,02 %",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T03:09:51.287Z",
+        "2026-12-21T04:11:11.703Z"
+      ],
+      "page_sha256": "2855ce8455a13d73333880f94e7833abb266ec3614852acaebc098d4e31b82ec",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.es/slots-jackpots/big-bass-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "RTP 94,6 %",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T03:09:55.553Z",
+        "2026-12-21T04:11:16.023Z"
+      ],
+      "page_sha256": "a979919fbed110cfaad667240e00335a2ad3f5b64bee07e6179b16b32a65a847",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.es/slots-jackpots/big-bass-splash/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 91,
+      "stated_as_printed": "RTP 91 %",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T03:10:04.046Z",
+        "2026-12-21T04:11:24.689Z"
+      ],
+      "page_sha256": "6ac123e2b908f6c8cb9b3f088a56c78d2c46a763e9221d2252e2e718a5e19d79",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.es/slots-jackpots/book-of-dead/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94,5 %",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T03:09:42.344Z",
+        "2026-12-21T04:11:02.737Z"
+      ],
+      "page_sha256": "fd4c406e709ebc208cf811fb602c4c0d1f648334b0ae4af6d07b7885ac9ba78d",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.es/slots-jackpots/gates-of-olympus/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94,5 %",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T03:09:59.800Z",
+        "2026-12-21T04:11:20.339Z"
+      ],
+      "page_sha256": "76d35f2cbc5ddc147a6dcb497abfd6235c7e164b29d7265f06ee658b561b423b",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.es/slots-jackpots/sugar-rush/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.45,
+      "stated_as_printed": "RTP 95,45 %",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T03:09:46.929Z",
+        "2026-12-21T04:11:07.337Z"
+      ],
+      "page_sha256": "d3f5c789c6d419363ccb2a4a185bfa747b1c82f9fb466d207e702148dfc5c826",
+      "own_jackpot": null,
+      "casino_page": "https://www.ice36.es/slots-jackpots/sweet-bonanza/",
+      "archived_copy": null
+    }
+  ]
+}

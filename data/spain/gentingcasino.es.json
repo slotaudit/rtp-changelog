@@ -1,0 +1,108 @@
+{
+  "casino": "Genting Casino",
+  "domain": "gentingcasino.es",
+  "country": "spain",
+  "country_name": "Spain",
+  "regulator": "DGOJ",
+  "licence_holder": "SKILL ON NET, SA",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.02,
+      "stated_as_printed": "RTP 94,02 %",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T03:08:58.647Z",
+        "2026-12-21T04:10:45.468Z"
+      ],
+      "page_sha256": "7b9d58a644d429847a76040b6c4c8996bcff62c7e698c88a6bc25d84c50c787b",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.es/casino/big-bass-bonanza/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.6,
+      "stated_as_printed": "RTP 94,6 %",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T03:09:02.934Z",
+        "2026-12-21T04:10:49.855Z"
+      ],
+      "page_sha256": "23057e49f94dc95f97d415357760f5f19a4727b1d915e4a783128b4c8896baa1",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.es/casino/big-bass-splash/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "book-of-dead",
+      "slot": "Book of Dead",
+      "studio": "Play'n GO",
+      "stated_rtp": 91,
+      "stated_as_printed": "RTP 91 %",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T03:09:11.550Z",
+        "2026-12-21T04:10:58.427Z"
+      ],
+      "page_sha256": "9ded427558005c8f86cbd33458252a4e6633162afbb20173ad2079cba51a80e5",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.es/casino/book-of-dead/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94,5 %",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T03:08:49.531Z",
+        "2026-12-21T04:10:36.212Z"
+      ],
+      "page_sha256": "22c4b1a46233e057348b18e11ff3be846350425d20405f0a758a84e11d125fa5",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.es/casino/gates-of-olympus/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sugar-rush",
+      "slot": "Sugar Rush",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 94.5,
+      "stated_as_printed": "RTP 94,5 %",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T03:09:07.252Z",
+        "2026-12-21T04:10:54.140Z"
+      ],
+      "page_sha256": "c6530c2be15a650f65b0bc6651f7d1e6f8f1ecf0d7473e0bb0ae4b05337a395b",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.es/casino/sugar-rush/",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.45,
+      "stated_as_printed": "RTP 95,45 %",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T03:08:54.258Z",
+        "2026-12-21T04:10:41.095Z"
+      ],
+      "page_sha256": "f78bdec7921997b1d55364aa1bb5ca311e4d37b213902df54bbb0695d6feb7a3",
+      "own_jackpot": null,
+      "casino_page": "https://www.gentingcasino.es/casino/sweet-bonanza/",
+      "archived_copy": null
+    }
+  ]
+}

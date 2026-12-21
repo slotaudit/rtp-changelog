@@ -1,0 +1,28 @@
+{
+  "casino": "247Bet",
+  "domain": "247bet.mx",
+  "country": "mexico",
+  "country_name": "Mexico",
+  "regulator": "SEGOB (Dirección General de Juegos y Sorteos)",
+  "licence_holder": "Producciones Móviles, S.A. de C.V.",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "gates-of-olympus",
+      "slot": "Gates of Olympus",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.5,
+      "stated_as_printed": "RTP 96.5%",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T03:08:30.089Z",
+        "2026-12-21T04:11:30.358Z"
+      ],
+      "page_sha256": "715946e80d4706bdc1ae02ff333be42684475995a3294ba077cd31e5bd1862aa",
+      "own_jackpot": null,
+      "casino_page": "https://247bet.mx/es-mx/slot/gates-of-olympus-pragmatic-play",
+      "archived_copy": null
+    }
+  ]
+}

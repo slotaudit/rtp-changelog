@@ -1,0 +1,76 @@
+{
+  "casino": "YoCasino",
+  "domain": "yocasino.es",
+  "country": "spain",
+  "country_name": "Spain",
+  "regulator": "DGOJ",
+  "licence_holder": "RANK DIGITAL CEUTA,S.A",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 95.67,
+      "stated_as_printed": "RTP TEÓRICO 95,67%",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T02:45:49.455Z",
+        "2026-12-21T03:51:58.301Z"
+      ],
+      "page_sha256": "1cb2a379689372b98249d065ac216732211bb3d70a0433ac8da2b44ed5f1eeb4",
+      "own_jackpot": null,
+      "casino_page": "https://www.yocasino.es/big-bass-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "big-bass-splash",
+      "slot": "Big Bass Splash",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "RTP TEÓRICO 96.71%",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T02:45:54.692Z",
+        "2026-12-21T03:52:03.258Z"
+      ],
+      "page_sha256": "5205ed3f5ba13983c0600a4ee0b5ac4d9bc179b350102b0bf15a8015433da447",
+      "own_jackpot": null,
+      "casino_page": "https://www.yocasino.es/big-bass-splash",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "sweet-bonanza-slot",
+      "slot": "Sweet Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.48,
+      "stated_as_printed": "RTP TEÓRICO 96.48%",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T02:45:44.643Z",
+        "2026-12-21T04:00:13.159Z"
+      ],
+      "page_sha256": "158a6c5f15a0c97e4f1b9f543577359d69f67b5d78ce20cde10b19bf67be6593",
+      "own_jackpot": null,
+      "casino_page": "https://www.yocasino.es/sweet-bonanza",
+      "archived_copy": null
+    },
+    {
+      "slot_slug": "wanted-dead-or-a-wild",
+      "slot": "Wanted Dead Or a Wild",
+      "studio": "Hacksaw Gaming",
+      "stated_rtp": 94.55,
+      "stated_as_printed": "RTP TEÓRICO 94.55%",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T02:46:05.062Z",
+        "2026-12-21T03:52:08.754Z"
+      ],
+      "page_sha256": "a9c458bdcfcb6190bea07f7d780b02a1449943e011d0c5fd7b70ca47455b35ab",
+      "own_jackpot": null,
+      "casino_page": "https://www.yocasino.es/wanted-dead-or-a-wild",
+      "archived_copy": null
+    }
+  ]
+}

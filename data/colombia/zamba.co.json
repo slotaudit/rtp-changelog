@@ -1,0 +1,28 @@
+{
+  "casino": "Zamba",
+  "domain": "zamba.co",
+  "country": "colombia",
+  "country_name": "Colombia",
+  "regulator": "Coljuegos",
+  "licence_holder": "E Total Gaming S.A.S.",
+  "figure_kind": "stated by the casino, not measured",
+  "source": "https://slotaudit.com/casinos",
+  "figures": [
+    {
+      "slot_slug": "big-bass-bonanza",
+      "slot": "Big Bass Bonanza",
+      "studio": "Pragmatic Play",
+      "stated_rtp": 96.71,
+      "stated_as_printed": "RTP 96,71%",
+      "read_on": "2026-12-21",
+      "read_times": [
+        "2026-12-21T03:12:47.644Z",
+        "2026-12-21T04:26:55.987Z"
+      ],
+      "page_sha256": "d2b720907f1b218c0d5b58857d6f8787371b31dd9b29175556375b173951c795",
+      "own_jackpot": null,
+      "casino_page": "https://www.zamba.co/juegos/big-bass-bonanza",
+      "archived_copy": null
+    }
+  ]
+}
