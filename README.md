@@ -92,4 +92,4 @@ CC BY 4.0 (`LICENSE`). Credit "SlotAudit, https://slotaudit.com/casinos" and say
 
 ## How to cite
 
-SlotAudit, *rtp-changelog: the RTP licensed online casinos state*, https://github.com/slotaudit/rtp-changelog, with the date or commit you used. For one figure, link the casino's page on https://slotaudit.com/casinos and say the figure is stated by the casino, not measured. `CITATION.cff` has the details.
+SlotAudit, *rtp-changelog: the RTP licensed online casinos state*, https://github.com/slotaudit/rtp-changelog, with the date or commit you used. For one figure, link the casino's page on https://slotaudit.com/casinos and say the figure is stated by the casino, not measured. The same figures as one table, with a DOI: SlotAudit data, `casinos/stated-rtp.csv`, https://doi.org/10.5281/zenodo.25420147 (every version); the data brief on the figures read from 16 to 19 December 2026: https://doi.org/10.5281/zenodo.25420936. `CITATION.cff` has the details.
